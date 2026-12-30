@@ -1,0 +1,57 @@
+schema_version: '1.0'
+protocol_id: pi5-static-method-comparison-v1
+status: exploratory_known_outcomes
+hardware_execution_enabled: false
+thesis_editing_enabled: false
+source_dataset: docs/analysis/pi5-reusable-dataset-20261014
+source_v5_config: configs/pi_prediction_v5.yaml
+rows: 60
+architectures: 20
+retained_runs: 180
+grouping: unchanged_v5_eight_groups
+targets: [conditional_estimated_energy_j_per_image, pipeline_ms_per_image]
+inputs: same_four_saved_architecture_quantities_and_two_batch_indicators
+evaluation:
+  outer: leave_one_v5_group_out
+  inner: leave_one_remaining_v5_group_out
+  selection: original_unit_equal_group_mae
+  exact_ties: fixed_method_order_then_larger_alpha_then_smaller_gamma_then_larger_k
+  standardization: training_only_population_sd_constant_scale_one
+  fit_row_weights: equal_condition_rows
+  report_joint_selection: true
+  target_backtransform: exp_only_for_log_methods
+  negative_original_target_predictions: retain_and_count
+  failure_policy: stop_and_preserve_error_no_silent_candidate_drop
+methods:
+  training_median: [{}]
+  ols_original: [{}]
+  ridge_original: [{alpha: 0.1}, {alpha: 1.0}, {alpha: 10.0}, {alpha: 100.0}]
+  ridge_log: [{alpha: 0.1}, {alpha: 1.0}, {alpha: 10.0}, {alpha: 100.0}]
+  raw_additive_ridge: [{alpha: 0.1}, {alpha: 1.0}, {alpha: 10.0}, {alpha: 100.0}]
+  huber_log: [{alpha: 0.1}, {alpha: 1.0}, {alpha: 10.0}, {alpha: 100.0}]
+  quadratic_log: [{alpha: 1.0}, {alpha: 10.0}, {alpha: 100.0}, {alpha: 1000.0}]
+  rbf_log:
+    - {alpha: 0.1, gamma: 0.041666666666666664}
+    - {alpha: 1.0, gamma: 0.041666666666666664}
+    - {alpha: 10.0, gamma: 0.041666666666666664}
+    - {alpha: 0.1, gamma: 0.16666666666666666}
+    - {alpha: 1.0, gamma: 0.16666666666666666}
+    - {alpha: 10.0, gamma: 0.16666666666666666}
+  knn_log: [{k: 3}, {k: 9}]
+huber:
+  threshold_multiplier: 1.35
+  threshold_scale: training_log_target_population_sd_or_one
+  max_iterations: 500
+  relative_coefficient_tolerance: 1.0e-9
+quadratic:
+  columns: 24
+  description: six base terms; four static squares; six static pairs; eight static-by-batch terms
+outputs:
+  tables: docs/analysis/pi5-method-comparison-v1-20261014
+  fit_archive: artifacts/analysis/pi5-method-comparison-v1/fit_records.jsonl.gz
+limits:
+  all_labels_previously_observed: true
+  local_physical_validation: false
+  no_post_score_search_expansion: true
+  no_word_or_formal_thesis_report: true
+  no_new_benchmark_or_runtime_features: true

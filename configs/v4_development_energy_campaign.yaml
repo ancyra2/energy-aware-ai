@@ -1,0 +1,8 @@
+# Use run_pi_v4_development.py for readiness, role and per-worker environment gates.
+protocol_id: pi5-v4-development-cost-v1
+base_config: v4_development_energy_run.yaml
+environment_label: pi5-v4-development-cost-v1
+models: [mobilenet_v2, mnasnet1_0, efficientnet_v2_s, resnext50_32x4d, regnet_x_400mf, densenet169]
+batch_sizes: [1, 2, 4]
+repeats: 3
+worker_timeout_seconds: 1800

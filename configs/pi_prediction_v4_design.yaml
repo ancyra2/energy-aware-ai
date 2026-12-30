@@ -1,0 +1,127 @@
+# Design register only; NOT an executable energy-campaign configuration.
+schema_version: '1.0'
+protocol_id: pi5-static-prediction-v4-design-v1
+status: design_only
+execution_enabled: false
+existing_models:
+  - {model: resnet18, family_group: residual, subgroup: resnet}
+  - {model: resnet50, family_group: residual, subgroup: resnet}
+  - {model: mobilenet_v3_small, family_group: mbconv_mobile, subgroup: mobilenet_v3}
+  - {model: mobilenet_v3_large, family_group: mbconv_mobile, subgroup: mobilenet_v3}
+  - {model: shufflenet_v2_x1_0, family_group: shufflenet, subgroup: shufflenet_v2}
+  - {model: efficientnet_b0, family_group: mbconv_mobile, subgroup: efficientnet}
+  - {model: efficientnet_b2, family_group: mbconv_mobile, subgroup: efficientnet}
+  - {model: convnext_tiny, family_group: convnext, subgroup: convnext}
+  - {model: densenet121, family_group: densenet, subgroup: densenet}
+  - {model: regnet_y_400mf, family_group: residual, subgroup: regnet}
+  - {model: squeezenet1_1, family_group: squeezenet, subgroup: squeezenet}
+new_models:
+  - model: mobilenet_v2
+    role: development
+    family_group: mbconv_mobile
+    subgroup: mobilenet_v2
+    weights: MobileNet_V2_Weights.IMAGENET1K_V2
+    head: classifier.1
+  - model: mnasnet1_0
+    role: development
+    family_group: mbconv_mobile
+    subgroup: mnasnet
+    weights: MNASNet1_0_Weights.IMAGENET1K_V1
+    head: classifier.1
+  - model: efficientnet_v2_s
+    role: development
+    family_group: mbconv_mobile
+    subgroup: efficientnet_v2
+    weights: EfficientNet_V2_S_Weights.IMAGENET1K_V1
+    head: classifier.1
+  - model: resnext50_32x4d
+    role: development
+    family_group: residual
+    subgroup: resnext
+    weights: ResNeXt50_32X4D_Weights.IMAGENET1K_V2
+    head: fc
+  - model: regnet_x_400mf
+    role: development
+    family_group: residual
+    subgroup: regnet
+    weights: RegNet_X_400MF_Weights.IMAGENET1K_V2
+    head: fc
+  - model: densenet169
+    role: development
+    family_group: densenet
+    subgroup: densenet
+    weights: DenseNet169_Weights.IMAGENET1K_V1
+    head: classifier
+  - model: alexnet
+    role: prospective_test
+    family_group: alexnet
+    subgroup: alexnet
+    weights: AlexNet_Weights.IMAGENET1K_V1
+    head: classifier.6
+  - model: vgg11_bn
+    role: prospective_test
+    family_group: vgg
+    subgroup: vgg
+    weights: VGG11_BN_Weights.IMAGENET1K_V1
+    head: classifier.6
+  - model: googlenet
+    role: prospective_test
+    family_group: inception
+    subgroup: inception_v1
+    weights: GoogLeNet_Weights.IMAGENET1K_V1
+    head: fc
+    checkpoint_builder_kwargs: {aux_logits: false, transform_input: false, init_weights: false}
+    training_note: Load official weights first, remove auxiliary heads, then replace fc; no auxiliary losses.
+workload:
+  batch_sizes: [1, 2, 4]
+  repeats: 3
+  warmup_images: 40
+  panel_images: 100
+  panel_cycles: 3
+  image_size: [224, 224]
+  dtype: float32
+  device: cpu
+  threads: 4
+  start_temp_max_c: 58
+  cooldown_seconds: 10
+  cooldown_poll_seconds: 5
+  cooldown_timeout_seconds: 600
+  settling_seconds: 10
+  observer_startup_seconds: 10
+  observer_stop_seconds: 3
+  post_settling_policy: bounded_wait
+  post_measurement_seconds: 2
+  max_clock_disagreement_s: 0.05
+  max_sample_gap_s: 2
+  timing_mode: nominal_write_time
+  allow_approximate_alignment: true
+bridge:
+  models: [resnet18, mobilenet_v3_small, convnext_tiny]
+  purpose: diagnostic_only_not_additional_training_rows
+  placement: before_new_development_cost_collection
+  absolute_relative_mean_difference_review_trigger: 0.10
+evaluation:
+  group_key: family_group
+  outer: leave_one_development_family_out
+  inner: leave_one_training_family_out
+  alpha_grid: [0.1, 1, 10, 100]
+  selection_metric: equal_family_mae_original_units
+  tie_break: fewer_features_then_larger_alpha
+  primary_target: conditional_estimated_energy_j_per_image
+  secondary_target: pipeline_ms_per_image
+  candidates:
+    - {name: expanded_v3_reference, target_scale: original, features: [ln_macs, ln_conv_linear_io, ln_batch]}
+    - {name: positive_core, target_scale: log, features: [ln_macs, ln_conv_linear_io, batch_is_2, batch_is_4]}
+    - name: positive_operation_proxy
+      target_scale: log
+      features: [ln_macs, ln_conv_linear_io, batch_is_2, batch_is_4, depthwise_mac_fraction, other_grouped_mac_fraction, ln1p_other_tensor_visits]
+  final_selection_candidates: [positive_core, positive_operation_proxy]
+stage_order:
+  - checkpoint_and_static_feature_audit
+  - local_accuracy
+  - environment_bridge
+  - development_cost_collection
+  - development_evaluation_and_final_v4_lock
+  - seal_prospective_predictions
+  - prospective_test_cost_collection
+  - single_preserved_test_evaluation

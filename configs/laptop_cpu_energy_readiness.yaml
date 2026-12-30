@@ -1,0 +1,10 @@
+# One owner-run instrumented readiness test, not a comparative campaign.
+model: resnet18
+batch_size: 1
+threads: 4
+warmup_images: 40
+panel_images: 100
+panel_cycles: 3
+environment_label: development-intel-cpu-energy-readiness-v1
+output_directory: artifacts/results/laptop-cpu-energy-readiness
+rapl_zone: /sys/class/powercap/intel-rapl:0

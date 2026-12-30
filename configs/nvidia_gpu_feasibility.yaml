@@ -1,0 +1,36 @@
+protocol_id: nvidia-gpu-memory-feasibility-v1
+models:
+- resnet18
+- resnet50
+- mobilenet_v3_small
+- mobilenet_v3_large
+- shufflenet_v2_x1_0
+- efficientnet_b0
+- efficientnet_b2
+- convnext_tiny
+- densenet121
+- regnet_y_400mf
+- squeezenet1_1
+- mobilenet_v2
+- mnasnet1_0
+- efficientnet_v2_s
+- resnext50_32x4d
+- regnet_x_400mf
+- densenet169
+- alexnet
+- vgg11_bn
+- googlenet
+batch_sizes:
+- 1
+- 2
+- 4
+warmup_images: 40
+measured_images: 8
+panel_images: 100
+threads: 4
+worker_timeout_seconds: 1800
+thermal_admission: false
+cooldown_seconds: 0
+output_directory: artifacts/results/nvidia-gpu-feasibility
+draft_measured_images: 12000
+draft_repeats: 3

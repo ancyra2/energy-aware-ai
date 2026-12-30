@@ -1,0 +1,12 @@
+# Separate prospective validation; original configurations remain unchanged.
+model: densenet121
+checkpoint_root: ../artifacts/eurosat_thesis_unseen_models
+checkpoint_audit: ../docs/analysis/pi5-unseen-runtime-20261012/checkpoint_reference.json
+manifest: ../artifacts/data-manifests/20260921T110537572387_colab_bound_manifest_ad8f873ad29140aea89ae103b4bb4114.json
+binding: ../docs/analysis/colab-binding-20260921.json
+dataset_root: ../artifacts/datasets/eurosat-v2/extracted/EuroSAT_RGB
+output_directory: ../artifacts/results/unseen-validation-v1
+batch_size: 1
+threads: 4
+device: cpu
+environment_label: pi5-unseen-validation-v1

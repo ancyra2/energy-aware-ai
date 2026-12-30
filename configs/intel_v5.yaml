@@ -1,0 +1,11 @@
+protocol_id: intel-cpu-static-compute-weights-v5-v1
+status: exploratory_known_outcomes
+hardware_execution_enabled: false
+campaign_directory: artifacts/results/intel-cpu-package-campaign/20261030T172857398335_08676985cec04430af45835c9d03f5f4
+pi_v5_config: configs/pi_prediction_v5.yaml
+training_targets: [package_counter_j_per_image, pipeline_ms_per_image]
+output_directory: artifacts/analysis/intel-v5-20261030
+methods: [training_median, common_data_v4_reference, v5_compute_weights]
+alpha_grid: [0.1, 1.0, 10.0, 100.0]
+zero_shot_pi_transfer: false
+physical_energy_validation: false

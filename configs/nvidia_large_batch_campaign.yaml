@@ -1,0 +1,5 @@
+protocol_id: nvidia-large-batch-device-campaign-v1
+base_protocol: configs/nvidia_large_batch_feasibility_v2.yaml
+pilot_directory: artifacts/results/nvidia-large-batch-memory-pilot-v2/20261103T100211280364_34e339cfe87246b4a2f5b2e461296f8f
+output_directory: artifacts/results/nvidia-large-batch-device-campaign
+worker_timeout_seconds: 1800

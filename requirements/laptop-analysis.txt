@@ -1,0 +1,4 @@
+# Recorded Pi analysis versions; binary wheels must match the new host.
+numpy==2.5.2
+PyYAML==6.0.3
+Pillow==12.3.0

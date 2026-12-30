@@ -1,0 +1,11 @@
+protocol_id: nvidia-gpu-endpoint-observer-pilot-v1
+expected_gpu_name: NVIDIA GeForce RTX 3050 Laptop GPU
+models: [resnet18, mobilenet_v3_small]
+threads: 4
+warmup_images: 40
+panel_images: 100
+panel_cycles: 3
+worker_timeout_seconds: 1800
+thermal_admission: false
+cooldown_seconds: 0
+output_directory: artifacts/results/nvidia-gpu-observer-pilot

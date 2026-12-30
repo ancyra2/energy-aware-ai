@@ -1,0 +1,17 @@
+# Synthetic CPU performance run; no pretrained downloads or energy measurement.
+inference:
+  model: resnet18
+  batch_size: 1
+  channels: 3
+  height: 224
+  width: 224
+  dtype: float32
+  warmup: 5
+  iterations: 10
+  # For YAML duration mode, set iterations: null and target_duration_s: 30.
+  target_duration_s: null
+  environment_label: null
+  seed: 42
+  threads: 4
+# Relative to this YAML file; --output-directory overrides relative to the CWD.
+output_directory: ../artifacts/results

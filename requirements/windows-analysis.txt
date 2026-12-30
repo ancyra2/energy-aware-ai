@@ -1,0 +1,7 @@
+# Same lightweight numeric/image versions as the recorded laptop CPU environment.
+# Windows wheels are validated separately; no torch, CUDA or energy backend.
+-c windows-constraints.txt
+setuptools==84.2.1
+numpy==2.5.2
+PyYAML==6.0.3
+Pillow==12.3.0

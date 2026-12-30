@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "result_type": "colab_binding_verification",
+  "inventory_sha256": "47a03b2a5fffd8c401b184eaad8e36027e764b22a1f95b1d932a61f79f0ae396",
+  "split_sha256": "c1f50dd023bc089b47d9046dab9aa9eaef78ce48ee5510b634bad0a4c5cbb1c0",
+  "class_to_index": {
+    "AnnualCrop": 0,
+    "Forest": 1,
+    "HerbaceousVegetation": 2,
+    "Highway": 3,
+    "Industrial": 4,
+    "Pasture": 5,
+    "PermanentCrop": 6,
+    "Residential": 7,
+    "River": 8,
+    "SeaLake": 9
+  },
+  "counts": {
+    "train": 18900,
+    "val": 4050,
+    "test": 4050
+  },
+  "assignment_sha256": "7411bb40e2ea36a72b8dab509a184d0ed1e64463c93d6f692537762115b5e78b",
+  "reference_archive": {
+    "md5": "c8fa014336c82ac7804f0398fcb19387",
+    "sha256": "8ebea626349354c5328b142b96d0430e647051f26efc2dc974c843f25ecf70bd",
+    "images_matched": 27000
+  },
+  "enumeration": "torchvision-EuroSAT-ImageFolder-flat-lexical-v1",
+  "test_order": "saved split.test list order (Subset shuffle=False)",
+  "colab_original_file_hashes_available": false,
+  "geographic_independence_established": false,
+  "created_at_utc": "2026-09-21T11:05:37.572387+00:00",
+  "verified_at_utc": "2026-09-21T11:06:24.089953+00:00",
+  "manifest_path": "artifacts/data-manifests/20260921T110537572387_colab_bound_manifest_ad8f873ad29140aea89ae103b4bb4114.json",
+  "manifest_sha256": "6680f877d15b9b85d8c275b84ac7abc9fe9d22aac54f26435413a46d6178861a",
+  "notebook_sha256": "ec10dba7bb1bbf5c605be44cd2f5f93736ed620505ad99dbae3cb46fa78e9b10",
+  "notebook_archive_path": "artifacts/provenance/colab-20260921/eurosat_cnn_finetuning_colab.ipynb",
+  "class_counts": {
+    "train": {
+      "AnnualCrop": 2100,
+      "Forest": 2100,
+      "HerbaceousVegetation": 2100,
+      "Highway": 1750,
+      "Industrial": 1750,
+      "Pasture": 1400,
+      "PermanentCrop": 1750,
+      "Residential": 2100,
+      "River": 1750,
+      "SeaLake": 2100
+    },
+    "validation": {
+      "AnnualCrop": 450,
+      "Forest": 450,
+      "HerbaceousVegetation": 450,
+      "Highway": 375,
+      "Industrial": 375,
+      "Pasture": 300,
+      "PermanentCrop": 375,
+      "Residential": 450,
+      "River": 375,
+      "SeaLake": 450
+    },
+    "test": {
+      "AnnualCrop": 450,
+      "Forest": 450,
+      "HerbaceousVegetation": 450,
+      "Highway": 375,
+      "Industrial": 375,
+      "Pasture": 300,
+      "PermanentCrop": 375,
+      "Residential": 450,
+      "River": 375,
+      "SeaLake": 450
+    }
+  },
+  "local_imagefolder_order_matched": true,
+  "all_eight_colab_report_class_supports_matched": true,
+  "source_urls": {
+    "eurosat": "https://raw.githubusercontent.com/pytorch/vision/v0.26.0/torchvision/datasets/eurosat.py",
+    "folder": "https://raw.githubusercontent.com/pytorch/vision/v0.26.0/torchvision/datasets/folder.py",
+    "archive": "https://huggingface.co/datasets/torchgeo/eurosat/resolve/c877bcd43f099cd0196738f714544e355477f3fd/EuroSAT.zip"
+  },
+  "source_file_sha256": {
+    "eurosat-v026.py": "0bc4376b8bc5fa149833ec447d58257b080e2557a4e8358161aac690c07dd114",
+    "folder-v026.py": "b2a36e520cf451d82b993e6fdaa1266d8526ef6a402dcf401f23f0c9cd0a8efa"
+  },
+  "evaluation": {
+    "resize": [
+      224,
+      224
+    ],
+    "interpolation": "bilinear",
+    "antialias": true,
+    "crop": null,
+    "input": "PIL RGB",
+    "to_tensor": "float32 RGB CHW divided by 255",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "test_shuffle": false,
+    "colab_batch_size": 32,
+    "colab_cuda_autocast": "float16 when CUDA available",
+    "local_accuracy_reproduced": false
+  }
+}

@@ -1,0 +1,4 @@
+# Numerical accounting policy only; does not start collection or enable a backend.
+# Two seconds is a gap rejection rule, NOT a validated accuracy threshold.
+max_sample_gap_s: 2.0
+allow_approximate_alignment: false

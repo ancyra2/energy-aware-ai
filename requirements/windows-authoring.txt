@@ -1,0 +1,9 @@
+# Optional document/plot tools for new reports, not the historical inference stack.
+-r windows-analysis.txt
+matplotlib==3.11.2
+python-docx==1.2.0
+lxml==6.1.1
+pdfplumber==0.11.9
+pypdf==6.21.4
+reportlab==4.4.9
+pypdfium2==5.13.0

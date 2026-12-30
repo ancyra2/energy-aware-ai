@@ -1,0 +1,7 @@
+protocol_id: pi-operation-thread-sensitivity-v1
+environment_label: development-operation-thread-sensitivity
+base_config: configs/pi_operation_latency.yaml
+base_config_sha256: 5fe0404c4c60665f4ee5cbded4e077bcefe00d5e14d895b4db95f356d203bdbf
+case_ids: [case-01, case-02, case-05, case-07]
+thread_counts: [1, 4]
+output_directory: artifacts/results/operation-thread-sensitivity-v1

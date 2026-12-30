@@ -1,0 +1,22 @@
+protocol_id: pi-operation-latency-feasibility-v1
+environment_label: development-operation-latency
+panel_path: docs/analysis/pi5-operation-scope-20261012/latency_panel_draft.json
+panel_sha256: d28c64df075c152925407c988c35be4aadafaa738a78722614f959eb7370381c
+output_directory: artifacts/results/operation-latency-v1
+repeats: 3
+order_seed: 42
+input_seed: 42
+threads: 4
+torch_version: 2.14.0+cpu
+torchvision_version: 0.29.0+cpu
+cooldown_seconds: 10
+start_temp_max: 58
+cooldown_poll_seconds: 5
+cooldown_timeout_seconds: 600
+worker_grace_seconds: 120
+timing:
+  warmup_calls: 10
+  target_timed_s: 1.0
+  measured_wall_timeout_s: 60.0
+  max_calls: 1000000
+  control_calls: 1000

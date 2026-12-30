@@ -1,0 +1,8 @@
+# Operator-only matched environment bridge. Use run_pi_v4_bridge.py for gates.
+protocol_id: pi5-v4-environment-bridge-v1
+base_config: v4_bridge_energy_run.yaml
+environment_label: pi5-v4-environment-bridge-v1
+models: [resnet18, mobilenet_v3_small, convnext_tiny]
+batch_sizes: [1, 2, 4]
+repeats: 3
+worker_timeout_seconds: 1800

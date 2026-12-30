@@ -1,0 +1,19 @@
+# Local folder audit only. The source reference is an annotation, not verification.
+classes:
+  - AnnualCrop
+  - Forest
+  - HerbaceousVegetation
+  - Highway
+  - Industrial
+  - Pasture
+  - PermanentCrop
+  - Residential
+  - River
+  - SeaLake
+width: 64
+height: 64
+max_file_bytes: 10485760
+seed: 42
+# train / validation / test; approximate when duplicate groups are indivisible.
+ratios: [0.6, 0.2, 0.2]
+source_reference: https://zenodo.org/records/7711810

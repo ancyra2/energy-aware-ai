@@ -1,0 +1,10 @@
+# One owner-run diagnostic, not a campaign or an observer-overhead comparison.
+model: resnet18
+expected_gpu_name: NVIDIA GeForce RTX 3050 Laptop GPU
+batch_size: 1
+threads: 4
+warmup_images: 40
+panel_images: 100
+panel_cycles: 3
+environment_label: development-nvidia-gpu-energy-readiness-v1
+output_directory: artifacts/results/laptop-gpu-energy-readiness

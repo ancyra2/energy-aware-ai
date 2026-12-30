@@ -1,0 +1,22 @@
+# Paths are relative to this YAML file. No training or automatic downloads.
+checkpoint_root: ../artifacts/eurosat_thesis_models
+checkpoint_audit: ../docs/analysis/colab-checkpoints-20260921.json
+manifest: ../artifacts/data-manifests/20260921T110537572387_colab_bound_manifest_ad8f873ad29140aea89ae103b4bb4114.json
+binding: ../docs/analysis/colab-binding-20260921.json
+dataset_root: ../artifacts/datasets/eurosat-v2/extracted/EuroSAT_RGB
+output_directory: ../artifacts/results
+batch_sizes: [1, 2, 4]
+warmup_images: 40
+threads: 4
+device: cpu
+environment_label: development-resnet18-batch-pilot-v1
+models: [resnet18]
+repeats: 3
+panel_images: 100
+panel_cycles: 1
+order_strategy: rotate
+order_seed: 42
+start_temp_max: 58
+cooldown_seconds: 10
+cooldown_poll_seconds: 5
+cooldown_timeout_seconds: 600

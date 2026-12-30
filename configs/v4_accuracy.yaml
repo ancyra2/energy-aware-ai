@@ -1,0 +1,13 @@
+# Classification only; no timing or energy collection. Model order is registered
+# separately from this existing single-model CLI configuration.
+model: mobilenet_v2
+checkpoint_root: ../artifacts/eurosat_thesis_v4_models
+checkpoint_audit: ../docs/analysis/pi5-v4-runtime-20261013/checkpoint_reference.json
+manifest: ../artifacts/data-manifests/20260921T110537572387_colab_bound_manifest_ad8f873ad29140aea89ae103b4bb4114.json
+binding: ../docs/analysis/colab-binding-20260921.json
+dataset_root: ../artifacts/datasets/eurosat-v2/extracted/EuroSAT_RGB
+output_directory: ../artifacts/results/v4-accuracy-v1
+batch_size: 1
+threads: 4
+device: cpu
+environment_label: pi5-v4-local-accuracy-v1

@@ -1,0 +1,6 @@
+protocol_id: nvidia-counter-consistency-diagnostic-v1
+model: resnet18
+batch_size: 8
+pairs: 6
+output_directory: artifacts/results/nvidia-counter-diagnostic
+worker_timeout_seconds: 1800

@@ -1,0 +1,20 @@
+# Planning values only; these are not a validated experimental protocol.
+benchmark:
+  warmup_iterations: 10
+  measured_iterations: 100
+  repetitions: 3
+measurement:
+  backend: pi_telemetry
+telemetry:
+  metrics:
+    - cpu_temperature
+    - cpu_frequency
+    - cpu_utilization
+    - ram
+    - throttling
+results:
+  # Relative to this YAML file. No directory or results are created yet.
+  directory: ../artifacts/results
+  formats: [json, csv]
+logging:
+  level: INFO

@@ -1,0 +1,8 @@
+# Conditional model estimates, not physically validated energy measurements.
+protocol_id: pi5-nominal-estimation-campaign-v1
+base_config: energy_run.yaml
+environment_label: nominal-pi5-campaign-v1
+models: [resnet18, resnet50, mobilenet_v3_small, mobilenet_v3_large, shufflenet_v2_x1_0, efficientnet_b0, efficientnet_b2, convnext_tiny]
+batch_sizes: [1, 2, 4]
+repeats: 3
+worker_timeout_seconds: 1800

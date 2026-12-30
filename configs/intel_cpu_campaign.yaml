@@ -1,0 +1,5 @@
+protocol_id: intel-cpu-package-campaign-v1
+base_protocol: configs/intel_cpu_protocol.yaml
+output_directory: artifacts/results/intel-cpu-package-campaign
+worker_timeout_seconds: 1800
+pilot_directory: artifacts/results/intel-cpu-observer-pilot/20261030T171239920655_32ccafd30482419aafb73c9dd668c739

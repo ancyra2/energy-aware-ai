@@ -1,0 +1,18 @@
+protocol_id: v6-saved-graph-static-features-v1
+status: exploratory_known_architectures_no_v6_fitting
+hardware_execution_enabled: false
+numeric_graph_execution_enabled: false
+graph_path: artifacts/analysis/pi5-v4-static-features-v1/graphs.json
+static_audit_path: docs/analysis/pi5-v4-static-features-20261013/audit.json
+dataset_path: docs/analysis/pi5-reusable-dataset-20261014/dataset.json
+family_config: configs/pi_prediction_v5.yaml
+models: 20
+batches: [1, 2, 4, 8, 16, 32, 64]
+feature_sets: [compute_batch, operator_mix, memory_batch_interactions]
+maximum_predictors_per_representation: 8
+target_datasets: [pi, intel, gpu_short, gpu_long, gpu_large]
+forward_target: forward_ms_per_image
+pipeline_target: pipeline_ms_per_image
+gpu_large_energy_fit_eligible: false
+output_directory: artifacts/analysis/v6-static-features-v1-20261103
+public_directory: docs/analysis/v6-static-features-v1-20261103

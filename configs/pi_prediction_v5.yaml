@@ -1,0 +1,54 @@
+schema_version: '5.0'
+protocol_id: pi5-static-compute-weights-v5-exploratory
+status: exploratory_known_outcomes
+hardware_execution_enabled: false
+training_targets:
+  - conditional_estimated_energy_j_per_image
+  - pipeline_ms_per_image
+dataset:
+  directory: docs/analysis/pi5-reusable-dataset-20261014
+  architectures: 20
+  condition_means: 60
+  retained_main_runs: 180
+  batches: [1, 2, 4]
+  repeats: 3
+  diagnostic_bridge_rows_allowed: false
+  all_outcomes_previously_observed: true
+features:
+  ln1p_conv_macs: ln(1 + saved Conv2d MACs per image)
+  ln1p_linear_macs: ln(1 + saved Linear MACs per image); zero is valid
+  ln_fp32_parameter_storage_bytes: ln(saved FP32 parameter storage bytes); equals ln(parameters) + ln(4), not actual traffic
+  ln_conv_linear_io: unchanged saved V4 ln(Conv2d/Linear input/output elements)
+  batch_is_2: existing batch-two indicator; batch one is reference
+  batch_is_4: existing batch-four indicator
+evaluation:
+  outer: leave_one_registered_group_out
+  inner: leave_one_remaining_registered_group_out
+  alpha_grid: [0.1, 1.0, 10.0, 100.0]
+  alpha_selection: original_unit_equal_family_mae
+  exact_tie: larger_alpha
+  target_scale: log
+  backtransform: exp_only_no_smearing_or_clipping
+  scaler: training_only_population_sd_constant_scale_one
+  intercept: unpenalized
+  fit_row_weights: equal_condition_rows
+  methods: [training_median, common_data_v4_reference, v5_compute_weights]
+groups:
+  residual: [resnet18, resnet50, regnet_y_400mf, resnext50_32x4d, regnet_x_400mf]
+  mbconv_mobile: [mobilenet_v3_small, mobilenet_v3_large, efficientnet_b0, efficientnet_b2, mobilenet_v2, mnasnet1_0, efficientnet_v2_s]
+  densenet: [densenet121, densenet169]
+  shufflenet: [shufflenet_v2_x1_0]
+  convnext: [convnext_tiny]
+  squeezenet: [squeezenet1_1]
+  plain_conv_large_classifier: [alexnet, vgg11_bn]
+  inception: [googlenet]
+excluded_inputs:
+  - observed_forward_or_pipeline_duration
+  - same_window_power_energy_or_utilization
+  - temperature_frequency_ram_or_accuracy
+  - architecture_family_or_campaign_kernel_identity
+prohibitions:
+  - changing frozen V3/V4 or historical partitions
+  - new feature or alpha search after this evaluation
+  - clipping, smearing, correction, run exclusion or model replacement
+  - treating current labels as fresh prospective validation

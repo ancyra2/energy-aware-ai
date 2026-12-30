@@ -1,0 +1,13 @@
+protocol_id: nvidia-gpu-batch-confirmation-v1
+expected_gpu_name: NVIDIA GeForce RTX 3050 Laptop GPU
+models: [resnet18, mobilenet_v3_small]
+batch_sizes: [2, 4]
+measured_images: 12000
+repeats: 3
+threads: 4
+warmup_images: 40
+panel_images: 100
+worker_timeout_seconds: 1800
+thermal_admission: false
+cooldown_seconds: 0
+output_directory: artifacts/results/nvidia-gpu-batch-pilot

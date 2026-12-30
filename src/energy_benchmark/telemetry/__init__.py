@@ -1,0 +1,1 @@
+"""Telemetry contracts and foundation."""

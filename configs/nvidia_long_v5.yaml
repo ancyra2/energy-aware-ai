@@ -1,0 +1,17 @@
+protocol_id: nvidia-gpu-long-window-static-compute-weights-v5-v1
+status: exploratory_known_outcomes
+hardware_execution_enabled: false
+campaign_directory: artifacts/results/nvidia-gpu-device-campaign/20261031T191539738880_f8c2aa7d9ae44fbebbedeab7b19a599d
+audit_path: artifacts/analysis/nvidia-gpu-campaign-20261101/audit/audit.json
+audit_proof: docs/analysis/nvidia-gpu-campaign-20261101/verification.json
+pi_v5_config: configs/pi_prediction_v5.yaml
+training_targets: [gpu_device_counter_j_per_image, pipeline_ms_per_image]
+output_directory: artifacts/analysis/nvidia-long-window-v5-20261101
+methods: [training_median, common_data_v4_reference, v5_compute_weights]
+alpha_grid: [0.1, 1.0, 10.0, 100.0]
+processed_images_per_run: 12000
+unique_images: 100
+panel_cycles: 120
+zero_shot_pi_intel_transfer: false
+physical_energy_validation: false
+matched_300_image_comparison: deferred_separate_study

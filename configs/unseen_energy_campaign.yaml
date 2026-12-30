@@ -1,0 +1,14 @@
+# Three fixed new-family checkpoints; 27 separate prospective runs.
+protocol_id: pi5-unseen-nominal-campaign-v1
+base_config: unseen_energy_run.yaml
+environment_label: pi5-unseen-validation-v1
+models:
+- densenet121
+- regnet_y_400mf
+- squeezenet1_1
+batch_sizes:
+- 1
+- 2
+- 4
+repeats: 3
+worker_timeout_seconds: 1800

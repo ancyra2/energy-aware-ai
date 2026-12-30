@@ -1,0 +1,24 @@
+# Explicit prospective nominal estimate; not physical measured energy.
+protocol_id: pi5-nominal-estimation-smoke-v1
+source_config: image_pilot.yaml
+observer_lock: powerjoular.lock.json
+model: resnet18
+environment_label: development-nominal-energy-estimate
+batch_size: 1
+warmup_images: 40
+panel_images: 100
+panel_cycles: 3
+threads: 4
+start_temp_max: 58
+cooldown_seconds: 10
+cooldown_poll_seconds: 5
+cooldown_timeout_seconds: 600
+settling_seconds: 10
+observer_startup_seconds: 10
+observer_stop_seconds: 3
+post_settling_policy: bounded_wait
+post_measurement_seconds: 2
+max_clock_disagreement_s: 0.05
+max_sample_gap_s: 2
+allow_approximate_alignment: true
+timing_mode: nominal_write_time

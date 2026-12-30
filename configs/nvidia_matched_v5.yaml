@@ -1,0 +1,17 @@
+protocol_id: nvidia-gpu-matched-300-static-compute-weights-v5-v1
+status: exploratory_known_outcomes
+hardware_execution_enabled: false
+campaign_directory: artifacts/results/nvidia-gpu-matched-300-campaign/20261103T085921798763_d4273b1d47f94004a65f7bf9d9b69361
+audit_path: artifacts/analysis/nvidia-gpu-matched-20261103/audit/audit.json
+audit_proof: docs/analysis/nvidia-gpu-matched-20261103/verification.json
+pi_v5_config: configs/pi_prediction_v5.yaml
+training_targets: [gpu_device_counter_j_per_image, pipeline_ms_per_image]
+output_directory: artifacts/analysis/nvidia-matched-v5-20261103
+methods: [training_median, common_data_v4_reference, v5_compute_weights]
+alpha_grid: [0.1, 1.0, 10.0, 100.0]
+processed_images_per_run: 300
+unique_images: 100
+panel_cycles: 3
+zero_shot_pi_intel_transfer: false
+physical_energy_validation: false
+matched_300_image_comparison: registered_separate_study

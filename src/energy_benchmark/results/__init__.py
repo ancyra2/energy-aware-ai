@@ -1,0 +1,1 @@
+"""Results contracts and foundation."""

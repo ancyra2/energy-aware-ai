@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "version": "1.1.1",
+  "source_commit": "69a5a5133823fa61fb41d347630f2dff32b40fab",
+  "release_url": "https://github.com/joular/powerjoular/releases/tag/1.1.1",
+  "asset_url": "https://github.com/joular/powerjoular/releases/download/1.1.1/powerjoular_1.1.1_arm64.deb",
+  "asset_sha256": "cd3917917b6e7aebbe4f74c8ae5891a7b5be40716eceed60661f59f135b3bf56",
+  "binary_sha256": "d57fd5de6d729c1c17ca57ad8efed4daf6de391b90efca8c00735c05e11e0533",
+  "binary_path": "../artifacts/tools/powerjoular/1.1.1/powerjoular",
+  "architecture": "aarch64",
+  "elf_needed": ["libc.so.6", "ld-linux-aarch64.so.1"],
+  "minimum_glibc": "2.38",
+  "model_id": "rbp5b1.0-64",
+  "regression": "polynomial",
+  "calibration_scope": "unknown",
+  "local_physical_validation": false,
+  "csv_format": "powerjoular-1.1.1-system-seconds",
+  "timestamp_timezone": "UTC (TZ=UTC supplied by wrapper)",
+  "runtime_validated": false,
+  "provenance_note": "Hashes of the official downloaded artifact; not an independently reproduced build. Ada runtime is linked into the binary; no separate JoularCore/CPU Load library in this release. Host libc is checked, not replaced."
+}

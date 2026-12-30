@@ -1,0 +1,3217 @@
+{
+  "schema": "software-1.0",
+  "roots": {
+    "CODE": "energy-aware-ai"
+  },
+  "units": "Energy per processed image in joules. See Tier 2 evidence/RUN_SCHEMA.md for counter units.",
+  "chronology": "V9 frozen laptop then Pi. V10 Pi CSF-GP retrospective.",
+  "verifiers": [
+    "scripts/verify_release.py"
+  ],
+  "limitations": [
+    "Software only. Tier 1 and Tier 2 are pending publication on Zenodo.",
+    "Raw literature records, rendered graphics and fonts excluded. Training metadata incomplete.",
+    "Historical dependencies incomplete",
+    "No trained classifiers or image files"
+  ],
+  "records": [
+    {
+      "scope": "energy-aware-ai",
+      "path": ".gitattributes",
+      "bytes": 171,
+      "sha256": "6064a17f7285da72f86e946124dd47d6d6553b447c14502bf1e4f1dc25f7d634"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "CITATION.cff",
+      "bytes": 542,
+      "sha256": "385e8385ce2b7647f54dfa8950baf93595b408c5487c00eacd2421fd2a922c56"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "DATA_AVAILABILITY.md",
+      "bytes": 2375,
+      "sha256": "180a9de45846dac5b1e34c8a5cc208e7ebc8c86bf0ece711eba5f6aeddefa590"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "cee0eca673b52ac8f805246b7997b79d5f8be4fc3b6046ec84283e5b2122733a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "README.md",
+      "bytes": 5383,
+      "sha256": "1020095c60fcf545e460736a0266fd217dfaccfc73096acf8de56da247d11ea9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "REPRODUCIBILITY.md",
+      "bytes": 5503,
+      "sha256": "810556a11be161b9dffb4ad525f857bafea923b802565539af056cbdb1d368a7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 7199,
+      "sha256": "9412da8a6e47b0a7e9c681a9ac738f5829f210584db8055f5f76ecc0b9851f6b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/accuracy.yaml",
+      "bytes": 568,
+      "sha256": "71cd3e28ad34c520f3f02903d4e2d8e3ead84f21931125e6ee7e5d0b520fcda5"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/batch_pilot.yaml",
+      "bytes": 792,
+      "sha256": "2bb1243ae689ebf26cf1f503693c83e28f8407349a2880d6880b634f7fd491ae"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/default.yaml",
+      "bytes": 464,
+      "sha256": "f1d359678766c7bdc268da91b91f2bfb521df671a140afc83937080684f1a9de"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/energy_campaign.yaml",
+      "bytes": 398,
+      "sha256": "a4fadc6ffd7735202186b95991040ff3ee49098f39fd7b693131b96c77745bc4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/energy_estimation.yaml",
+      "bytes": 215,
+      "sha256": "6d4558bbecca76beca5c183ee380d2d7ce95ffe2799c2f3073bf92cb758f362d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/energy_run.yaml",
+      "bytes": 683,
+      "sha256": "853f3424be3e9ce824ad56a6bfac763d2cce89ab65bf192bca205d2dd431c228"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/eurosat.yaml",
+      "bytes": 451,
+      "sha256": "6a095f264a232f3b630311e868f19f95db1651493f3bb908cd5f9589edd51dce"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/image_pilot.yaml",
+      "bytes": 888,
+      "sha256": "f8dbe3a0fcff6f8affe612792b1cfd717ba99c6807a9f685e89cef9fd80923be"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/intel_cpu_campaign.yaml",
+      "bytes": 297,
+      "sha256": "b7e9f9693e19712ebfe56b304f9f939041446ddf92a763f2b3f0f136887660de"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/intel_cpu_protocol.yaml",
+      "bytes": 701,
+      "sha256": "26f4ccc768183700fbb0f465e98114d90935dbd76d05e978c8cec4918be0ca9c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/intel_v5.yaml",
+      "bytes": 583,
+      "sha256": "75feb9ada130d8ce44aabe2c5340f1e35cc2c7c2fbd6f59c9e1d148aee788ebd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/laptop_cpu_energy_readiness.yaml",
+      "bytes": 335,
+      "sha256": "ad97f14586bd1270d8adac40940e2ca79829f622eb606d64464184cce7d00244"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/laptop_gpu_energy_readiness.yaml",
+      "bytes": 352,
+      "sha256": "84362ec236a3abbc72d27fc476876b5e992d8f931cd158e31f65bcc531dd24b3"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/laptop_smoke.yaml",
+      "bytes": 1047,
+      "sha256": "9f6006120ba722efc0c60100fc6a547156e5a8831f3d2daa8887fe65cb4ca51a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/multi_model_batch_pilot.yaml",
+      "bytes": 908,
+      "sha256": "937cc641b4a9d05d0f34b88ee2bd4da11dad8cdb1f24dc0950b79d80a63e24e7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_counter_diagnostic.yaml",
+      "bytes": 184,
+      "sha256": "27a119a6844ff24cccf2ae40c3f2c9a5ec3f3e03aa2b656dd6ae05cda214aae1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_gpu_batch_pilot.yaml",
+      "bytes": 373,
+      "sha256": "389ca29da34470aa9b11957ed53c89137239f02e371887aa40184319b94ee2b5"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_gpu_campaign.yaml",
+      "bytes": 305,
+      "sha256": "5f6ed818fe65fdb7f92d8aa13293469cbace265fe6f32b4b7dd937db48a122c4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_gpu_feasibility.yaml",
+      "bytes": 638,
+      "sha256": "b53cf71fe696e790ba8e8619266067e8c0be2fb4cbea6bffecefc99926f16861"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_gpu_matched_campaign.yaml",
+      "bytes": 315,
+      "sha256": "629218aee82d92ee5ac4d3b7582e14d595d8ae3d02bbeb5569c559d09a0545e2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_gpu_observer_pilot.yaml",
+      "bytes": 343,
+      "sha256": "d93e5d8f03d484f455ef114d03b1f4af43add5d5c8933bca6708afa6e298f465"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_gpu_window_pilot.yaml",
+      "bytes": 381,
+      "sha256": "5bbe9ef1c5d2bd8e7ad77e0aa5aca5126191f1b855b7b355bae9c6e96c875043"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_large_batch_campaign.yaml",
+      "bytes": 338,
+      "sha256": "116825bee5ea9a26ddb679aea95ea4e414e109ff71fa9feed3a65377b09e4a0a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_large_batch_feasibility.yaml",
+      "bytes": 642,
+      "sha256": "8d9ada080b383904cd5af54c200c7e51cb33e6b65dfea0bdb634cfcf0989dea7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_large_batch_feasibility_v2.yaml",
+      "bytes": 641,
+      "sha256": "2cd1ccb1bb5b7db834bbb8d729d88d7db856703e311ef02a1ad9e03c68502f2c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_long_v5.yaml",
+      "bytes": 892,
+      "sha256": "6082ceecadf46e8126f8988b52b9ffc48068d5d1351bc80b2078d2b7559fd5d6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/nvidia_matched_v5.yaml",
+      "bytes": 889,
+      "sha256": "af36994205c7096fc34c16509c84c96521f07d2b8f61f7148b5575aa4c78a33c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/observer_pilot.yaml",
+      "bytes": 582,
+      "sha256": "3d358e5c08ff1d815d0a8772108ada9f128029df9039ad7c933480252303b8e5"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/observer_resnet18_diagnostic.yaml",
+      "bytes": 587,
+      "sha256": "89c141436c768bcdc17312c2fe315d73397cec563330dc19f45a7c11d6d232e5"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/pi_method_comparison_v1.yaml",
+      "bytes": 2428,
+      "sha256": "4b2890af1c4c3ad8fd6ef2755cf9ed5e363520c3f3ad18713474083b7332b05d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/pi_operation_latency.yaml",
+      "bytes": 669,
+      "sha256": "5fe0404c4c60665f4ee5cbded4e077bcefe00d5e14d895b4db95f356d203bdbf"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/pi_operation_thread_sensitivity.yaml",
+      "bytes": 377,
+      "sha256": "8cc15af1c8dce895edc4a0d723441349b55d84aa45359150d35ffd31097b0673"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/pi_prediction_v4_design.yaml",
+      "bytes": 4670,
+      "sha256": "0aa9de00c3216edee7008b30f05d2638293eab3baee19f6accaa8216eb8dde4c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/pi_prediction_v5.yaml",
+      "bytes": 2300,
+      "sha256": "d0ef483f2211014844578aad882dc87bc93527e77ece435d540d875a0af563fd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/powerjoular.lock.json",
+      "bytes": 1166,
+      "sha256": "49fa2da1afed2f8012fbe6665d2634111303cd1dd299ac5bbbe092722d50a7bd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/pytorch.yaml",
+      "bytes": 483,
+      "sha256": "c446fe1446dee8b3ee9023e1cfcd161002caf777c1ec5619f397c3bea2945c9b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/real_data.yaml",
+      "bytes": 590,
+      "sha256": "82d5540ed9b22797783f31fddb1f0049841def29972405ff2a9a0e4bfc8715e3"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/unseen_accuracy.yaml",
+      "bytes": 627,
+      "sha256": "3e2e758eea1e9f1bd253ac0a6b1067071ec96464b8e3dbbd9d70aaa8579197dd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/unseen_energy_campaign.yaml",
+      "bytes": 312,
+      "sha256": "74a5786493aa775cb88bd3a7e14dac71df56264096585797e9e058e41c710d96"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/unseen_energy_run.yaml",
+      "bytes": 679,
+      "sha256": "c96b6cffae3ea71ddbc1aa671c18ce79babf922fbaccd29df6ff79ca36526e67"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/unseen_image_pilot.yaml",
+      "bytes": 852,
+      "sha256": "46419fb99d7c16dc6996a3835e5d09750e7c6cef726156e7daf7b0acc67e291d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/v4_accuracy.yaml",
+      "bytes": 682,
+      "sha256": "870b955cab83ae9fab0063cf3e9143da419185cad7517e9b4a3ea2086b983e61"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/v4_bridge_energy_campaign.yaml",
+      "bytes": 325,
+      "sha256": "0bc6ad0088e0999dcd9bb4d85495c3201274e5139da3735b063df2ce6f634657"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/v4_bridge_energy_run.yaml",
+      "bytes": 698,
+      "sha256": "b36b4580eaaa4066945637e47fee15c77ffbdd554d279747a57d74145f6a2cca"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/v4_bridge_image_pilot.yaml",
+      "bytes": 831,
+      "sha256": "5bd503b63bedce9320ccfd878f7a1550bfe6a8e438c321afa780bf9d5da5a021"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/v4_development_energy_campaign.yaml",
+      "bytes": 378,
+      "sha256": "47d0e2dd7e7ca7253c930e06085eedc0a7b18c5c8ad1821ee8922e9ae95f07ab"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/v4_development_energy_run.yaml",
+      "bytes": 695,
+      "sha256": "add1b347bf942216e8f36d8f9395fb8b7abfc5adf777dd90d15d056e289dd2dd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/v4_development_image_pilot.yaml",
+      "bytes": 898,
+      "sha256": "e18b86efdf61a80171d25ec78305985a6753ef8ee2441a6a8ce34a991ef6c9d2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/v4_prospective_energy_campaign.yaml",
+      "bytes": 317,
+      "sha256": "73914a65bc966092d3c090d454a633e73c7071bf85e16abbb991b507d54da018"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/v4_prospective_energy_run.yaml",
+      "bytes": 691,
+      "sha256": "666eaf923ea7d899126ab7e682d1989adb405b9c164d6600a3fde7cc4542f30f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/v4_prospective_image_pilot.yaml",
+      "bytes": 834,
+      "sha256": "88a7ae09b7491a829afeaf1afea6a24cbf8390fa1c0a47e657beb44d1f568b34"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "configs/v6_static_features_v1.yaml",
+      "bytes": 897,
+      "sha256": "256b65c8b507ce3c67c77a1636e70ef71ff916408082f744010c468344d2e006"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "docs/THESIS_OVERVIEW.md",
+      "bytes": 3970,
+      "sha256": "94232d554d8e451008b83c6ca540271850bae245a969497fb1ddc1f9874796ab"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "docs/analysis/colab-binding-20260921.json",
+      "bytes": 3589,
+      "sha256": "4403c404ecdd556b6a0f3ba54a18300246d3f34727d7ffbf3e41ac638828443a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "docs/analysis/pi5-operation-scope-20261012/latency_panel_draft.json",
+      "bytes": 25974,
+      "sha256": "d28c64df075c152925407c988c35be4aadafaa738a78722614f959eb7370381c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "docs/plans/eight-model-batch-v1.json",
+      "bytes": 17383,
+      "sha256": "12f2f356936e045d90a7f6099425756690632f835d221f70e5060c54d3f25706"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "docs/publications/README.md",
+      "bytes": 679,
+      "sha256": "f3193e19f5298cccc1b77dcca196e5a455ef5b4d0d371d5e95ca67fdad016675"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "docs/research/RELEASE_SCHEMA.md",
+      "bytes": 2092,
+      "sha256": "ed6b8cb2053c54baef7bcd09d4ab13beb252e12855a4ee97a6789064325cf5a8"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "docs/research/TECHNICAL_INPUTS.md",
+      "bytes": 3200,
+      "sha256": "20c85e68c6a52af08e8de6decb9539567a9fb81b65f49f1ee814b82c4188d520"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "notebooks/README.md",
+      "bytes": 1935,
+      "sha256": "1eadd2b95cd37759d25bb064a2751a16a7cbbe75d73852f2d0bbc24cd82a0936"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "notebooks/V8_EuroSAT_14_CNN_Colab_Notebook.ipynb",
+      "bytes": 57294,
+      "sha256": "7b5db8520ad15f390acfe70cf19e4f14b3cee787a86b780bebbcb9c587dc2c9e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "notebooks/eurosat_unseen_families_colab_v1.ipynb",
+      "bytes": 29878,
+      "sha256": "bd0759bd43a58a9ace34facb28a0a14a771e512accec4f3f5c2a310a6174c995"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "notebooks/eurosat_v4_extension_colab_v1.ipynb",
+      "bytes": 47246,
+      "sha256": "b8df035af533d33ece27e9e7942ef03120517bbcc9ac46f7435a67cd4a0986a9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "notebooks/eurosat_v6_prospective_validation_colab_v1.ipynb",
+      "bytes": 49802,
+      "sha256": "1568403c6c5a0dfad15c12b051f46c09ba6a1db02a4c4f454f671430dd59d8e6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "notebooks/v4_colab_support.py",
+      "bytes": 7733,
+      "sha256": "d4d954357212571914879a926c8985d4dd1f5c573f57059eb92347d79f1f282c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "pyproject.toml",
+      "bytes": 547,
+      "sha256": "8f6f3f278a6fb2ca7da3fa7fe1c438c0ea060c71d5c5594829b192df622866c9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "requirements/laptop-analysis.txt",
+      "bytes": 114,
+      "sha256": "2cde87a0a84290d7fab599978e83658d2559eeb9e9e7f8d9e2f42f0593b5a39b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "requirements/windows-analysis.txt",
+      "bytes": 247,
+      "sha256": "263727cfe89f5360da8c32e2e584cb5c525b0459ab9e8e20087912c91c7286c0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "requirements/windows-authoring.txt",
+      "bytes": 226,
+      "sha256": "6276b42afab10c8f62a845191155d28f726d8b6374e2d52bc5997129c87e5321"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "requirements/windows-constraints.txt",
+      "bytes": 539,
+      "sha256": "223999567122349c2f648a622bbb2faa70b68f0ab883c2feb9787e0b86a949bf"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-collector-confirmation-review-v1-20261105/report.py",
+      "bytes": 14980,
+      "sha256": "3cbc24984d1c516b0890102d8e0d83dadaf8887a82d1ec0062708be0e55f9e68"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-collector-confirmation-v1-20261105/isolation.py",
+      "bytes": 7082,
+      "sha256": "91d006b1922c3dad151c67fd2544fc44709ce912807b17c75872decb9cea00a5"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-collector-confirmation-v1-20261105/review_results.py",
+      "bytes": 4925,
+      "sha256": "3a41f5f7f37880a02730be623cd39b7e6eddd098b4134d71077851754c14e428"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-collector-confirmation-v1-20261105/test_confirmation.py",
+      "bytes": 5268,
+      "sha256": "ed937a733624e81f4cb1c4772f2a0485eff8a8cfddd2fe7da7dd7d50d8f43061"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-acceptance-v1-20261105/isolation.py",
+      "bytes": 6498,
+      "sha256": "2362fbdd8b73fb17d86afe819cc2156aa26df865a1c40b4e7c6a4184dacb84ca"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-acceptance-v1-20261105/review_results.py",
+      "bytes": 4985,
+      "sha256": "adda0585bc31d30ce2794d122488491ff2dbf94c6d8d1dedd3f9a93d3fb19e91"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-acceptance-v1-20261105/test_acceptance.py",
+      "bytes": 2297,
+      "sha256": "afa80591cda883abea2977aa1c71e5466a12bb3774e77457b1f3395a2a4c7e08"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-acceptance-v1-20261105/worker_impl.py",
+      "bytes": 5924,
+      "sha256": "e7bf3299535b7e57d072cca5917861d0cf5b11e1f587871cf2624276fa048ee1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-batch-analysis-v1-20261105/analyze.py",
+      "bytes": 7721,
+      "sha256": "0d2db84cb8469933093636b0739364342b8e67bdeb6ff598f81cc3d58163ac37"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-batch-window-review-v1-20261113/figures.py",
+      "bytes": 4287,
+      "sha256": "63e53a204241b32ddc8e359bcd5b4e0927fdde27558aeb618ea729b32cdfb1df"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-batch-window-review-v1-20261113/seal.py",
+      "bytes": 1567,
+      "sha256": "f34517af1e54ba6d0ee8ebb19c5c0b74178abf9d25b4ff9a59ee56386cb24dad"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-batch-window-v1-20261113/audit.py",
+      "bytes": 12231,
+      "sha256": "11493b27d4a253f210d6b518949b76aa9407b861a2ac6973c3158ac46663a29b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-batch-window-v1-20261113/campaign.py",
+      "bytes": 6263,
+      "sha256": "165e56baee28055ae4133fdc68b4312061d3b34c8f96c99c800d47a75ed125a1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-batch-window-v1-20261113/factorial_support.py",
+      "bytes": 8138,
+      "sha256": "64eb369b0de18c50976f2158d3dbcdd8bbc03266143cb7b1db5d2d01cf70cf5c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-batch-window-v1-20261113/offline.py",
+      "bytes": 3455,
+      "sha256": "644f489e09fbfa5d6283fc90c5a905a8a97fa5bf36499655aebd3b98beff541c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-batch-window-v1-20261113/test_campaign.py",
+      "bytes": 13188,
+      "sha256": "6909c6fec4ae2d58ca4b3ad7b0bfb0c446835d9d76cbc4faac02eb3b4677b09e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-large-batch-review-v1-20261105/summarize.py",
+      "bytes": 7095,
+      "sha256": "f66020ed6a7bb4321351a9ee15bffb24979bbce64f6d76c82da4965fc054149b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-large-batch-v1-20261105/isolation.py",
+      "bytes": 9166,
+      "sha256": "d7d6118bc6c999aec25c3b8947d19136bd3dc04e717b2df71590057daeb56db0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-large-batch-v1-20261105/review_results.py",
+      "bytes": 6052,
+      "sha256": "e3d56945d90a33f67c22e9a54e0eeee483fd6364ef29e66b95d73a1013bacd06"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-large-batch-v1-20261105/test_campaign.py",
+      "bytes": 4845,
+      "sha256": "f24cd0d4a1691c5abbe8472bec1ce877f64d0cbdf69e7a0fcc748ee27fd29ed1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-large-batch-v1-20261105/worker_impl.py",
+      "bytes": 5952,
+      "sha256": "cfd177c7e6d042396e76ce462034410fa0b757f33bc742a77655e4bf75f9b520"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-modeling-v1-20261105/study.py",
+      "bytes": 5529,
+      "sha256": "2dc9632f55d54c86c9c24f6666a038a2b0f112a60b32af19f9f02cd8df63c176"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-modeling-v1-20261105/verify_report.py",
+      "bytes": 9276,
+      "sha256": "6a1b3fd84c162cd29e6935131113e88921f4588d77fba257d3cb145b169129ec"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-precheck-v1-20261105/isolation.py",
+      "bytes": 6950,
+      "sha256": "3474fde95133584af08c0c64f1931dcdff349263aed276c7c9fbf0d9779132c7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-precheck-v1-20261105/review_results.py",
+      "bytes": 5529,
+      "sha256": "444e5015e9548f3332b5a592fdc3ffdca12c237ca8537ce424ae183354d1fbd7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-precheck-v1-20261105/test_acceptance.py",
+      "bytes": 3017,
+      "sha256": "c063b3eb691c6c66bef163bdb9df5d26cf1d70776d17da1272f2089076631808"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-precheck-v1-20261105/worker_impl.py",
+      "bytes": 5924,
+      "sha256": "e7bf3299535b7e57d072cca5917861d0cf5b11e1f587871cf2624276fa048ee1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-product-modeling-v1-20261105/run.py",
+      "bytes": 5558,
+      "sha256": "5045fac3157d8c6564f335b20a3e9cfa4002731dcd123604df3cf2f1a28316f5"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-product-modeling-v1-20261105/verify_and_report.py",
+      "bytes": 6199,
+      "sha256": "c38f5d30321fbaa01292776258bca9ea8a4460bf12e373e4f974d93dbf78ee17"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-short-six-v1-20261106/isolation.py",
+      "bytes": 6184,
+      "sha256": "5c02036fc9b83a7093b992260eb58f7de8c29ff526952e210dcec48feabcb49b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-short-six-v1-20261106/review_results.py",
+      "bytes": 6045,
+      "sha256": "f8b4a8de5fef85b2eb7ac04d4b806afd2a69521783596933a58c7d1f91df0823"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-short-six-v1-20261106/worker_impl.py",
+      "bytes": 5987,
+      "sha256": "ae77e4060647a6023cd2226afea20e348153289ac6f27f0e04ada6be9c942d99"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-short-twenty-v1-20261106/isolation.py",
+      "bytes": 6082,
+      "sha256": "3a0d1b76c4e98a8f472c2ac2457444aa571056f0625e9e7059fd18d1bcc1faec"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-short-twenty-v1-20261106/review_results.py",
+      "bytes": 6047,
+      "sha256": "e2a5abe7569f91b5b8053ae746d6956f6007ccf603172d0703a3f5a9090f4f16"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-short-twenty-v1-20261106/worker_impl.py",
+      "bytes": 5950,
+      "sha256": "410323f5f2156ad1ab16983120e6b10b5cb1e3805e0e2c82eaac0cd785047deb"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-six-transfer-evaluation-v1-20261105/verify_report.py",
+      "bytes": 4845,
+      "sha256": "ae9b82ec0a6a5103974a36dacea154a14f4cdd1737ea04c065446fd6ba83f560"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-six-transfer-v1-20261105/evaluate.py",
+      "bytes": 3349,
+      "sha256": "e47b3ce5167a0cbc339c1a28169c1d12b0e1e71c36d978ca9e2d4d7a9bd235e4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-six-transfer-v1-20261105/forecast.py",
+      "bytes": 3209,
+      "sha256": "a8caed3902221f42409b9f6c52bad2c458df0499bbdd43a6c4b632c1d344bc91"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-six-transfer-v1-20261105/isolation.py",
+      "bytes": 9846,
+      "sha256": "237be5f43c38ce7f708e235fef52cb5c9235e3cbeceabf994dc5433d9c7fff27"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-six-transfer-v1-20261105/review_results.py",
+      "bytes": 6050,
+      "sha256": "3215e10195ae44ab93c224b7084bbe0831b317ce5c1c19552d5f845269977c3d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-six-transfer-v1-20261105/test_transfer.py",
+      "bytes": 1622,
+      "sha256": "fbe6525439ac86997d327216546df6a5a588d51240237e45450809f31d8409eb"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-g-six-transfer-v1-20261105/worker_impl.py",
+      "bytes": 5989,
+      "sha256": "088a1d77c9be1a9957a12787a3a77ab427519876720a9cbd90e4f68f553beba7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-measurement-audit-v1-20261104/analyze.py",
+      "bytes": 5148,
+      "sha256": "d3c72646409e4da5dd1f7f5187b98362872fc5716981a204998be61f1cb4a9eb"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-measurement-audit-v1-20261104/report.py",
+      "bytes": 15801,
+      "sha256": "2f9076ca917c59c272369e22aec8cc3abf42493c7befca5352398e106348c8c8"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-measurement-audit-v1-20261104/test_diagnostics.py",
+      "bytes": 2201,
+      "sha256": "db351564a1fcc6158c41bf72090c5d18ed1ed3334852ea142c567e48a1b1391c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-measurement-audit-v2-20261104/analyze.py",
+      "bytes": 5148,
+      "sha256": "d3c72646409e4da5dd1f7f5187b98362872fc5716981a204998be61f1cb4a9eb"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-measurement-audit-v2-20261104/run_controls.py",
+      "bytes": 4000,
+      "sha256": "4bf35f76e2499cd6dc7fb8a08ba1aa8ccc806c274b78d63265bb4048c23c7386"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-measurement-audit-v2-20261104/test_control_launcher.py",
+      "bytes": 914,
+      "sha256": "5133ac3482e54155a54a7d307a587da5ee03cb3e33358b4f7076272b2a019a97"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/gpu-measurement-audit-v2-20261104/test_diagnostics.py",
+      "bytes": 2201,
+      "sha256": "db351564a1fcc6158c41bf72090c5d18ed1ed3334852ea142c567e48a1b1391c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-device-energy-ranks-v1-20261109/compare.py",
+      "bytes": 9429,
+      "sha256": "5bf1c25d18fa3b22ddc82a1bec8b3c99766b9c6ddfd1579d99db67fc6f1c877a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-gp3-intel-long32-v1-20261109/evaluate.py",
+      "bytes": 7383,
+      "sha256": "9d729a1c95fdd449798677f53fb42a06b9b8f1fc781f25208eb24c64049fce94"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-gp3-short300-32-v1-20261109/evaluate.py",
+      "bytes": 6212,
+      "sha256": "566757b480306708872689b398ffa9e7b413e7aa60fb532e3e35d2c07f99651d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-gpu-short-long-comparison-v1-20261113/compare.py",
+      "bytes": 10217,
+      "sha256": "8a005a8c32c8817e5a978951e31e6693304ba64c0f58559e5237832ec66adef7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-gpu-short-long-comparison-v1-20261113/timing_review.py",
+      "bytes": 5153,
+      "sha256": "e88a0097a2c4ed37dd0543c9811f642e0f0320971a53f2227018f6c80b76e0bb"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-mission-hypotheses-v1-20261113/analyze.py",
+      "bytes": 28889,
+      "sha256": "9efe66a6885290a4bd40e88bc6b4ea8d36e57f3432f264571cf5651370a5e4e1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-pi-catboost32-test8-v1-20261109/evaluate.py",
+      "bytes": 9256,
+      "sha256": "137005c517e541e60f42f7c4ac2ae9fe95c8487b7449312a715ce513c4cd7ff6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-pi-dev40-v1-20261109/evaluate.py",
+      "bytes": 5712,
+      "sha256": "b5eb27b85ad57a8e29ab923cfb485fd3d8394266974d81b9cfbda6e6432bf524"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-pi-excluded4-dev30-v1-20261109/evaluate.py",
+      "bytes": 6826,
+      "sha256": "46b568547fb53213b6f853438687391794a64d63cf4d1818becd0ce6d399c211"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-pi-family-covered34-v1-20261109/evaluate.py",
+      "bytes": 9481,
+      "sha256": "c09b560d78d3e4ff31259b10c483f29df449c85a08bbbbd49f0677fa7b382b89"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-pi-feature-ablation32-v1-20261109/evaluate.py",
+      "bytes": 9508,
+      "sha256": "efbcf0fff745b3519279ac181feaa5ccc60de746f46e06c39ae3bd01fc1415c0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-pi-loglog32-test8-v1-20261109/evaluate.py",
+      "bytes": 6333,
+      "sha256": "7817d9c1f2c6f0b2e290e107a40f136bab124346fba3cf23c07baa0e060d9c74"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-pi-math32-test8-v1-20261109/evaluate.py",
+      "bytes": 12197,
+      "sha256": "257c72168d3d29949147d7a58d16f3d38d2080cf58f991afd4908da7db64be45"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v10-pi-mlp32-test8-v1-20261109/evaluate.py",
+      "bytes": 9900,
+      "sha256": "df07baebd105413a8f581464a902a4dbc70c7b41cfdd6c03589b8b6989a398db"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v19-energy-aware-findings-v1-20261113/common.py",
+      "bytes": 4244,
+      "sha256": "f155e06740a984dd6dca94a1701ce0e0cbc0e40dae77a0efecd88099433919a4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v19-energy-aware-findings-v1-20261113/figures.py",
+      "bytes": 17572,
+      "sha256": "228cd6bb7475e3e3dba6502884eaeff619e11443ba402cd2911eda1911211fc1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v19-energy-aware-findings-v1-20261113/report.py",
+      "bytes": 50410,
+      "sha256": "2a9ac29958c15e37d30d20236b2489ea35b7556cb66b98726243d9561da72194"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v19-energy-aware-findings-v1-20261113/seal.py",
+      "bytes": 1917,
+      "sha256": "f2ef90db3c16eed7a4d513815e0b608453bb966befb7e125a53382705e13c032"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-expansion-v1-20261106/campaign.py",
+      "bytes": 16930,
+      "sha256": "354ddb6aeaf80b8e1dcc420d290d843c5ec9bba0f3cf7c1c41d9a1cc7b69486e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-expansion-v1-20261106/common.py",
+      "bytes": 1518,
+      "sha256": "e3d5afbe7129ff6369692a4583811042d8a059ccfe3da4834f54ce4ffe73e4ac"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-expansion-v1-20261106/finalize.py",
+      "bytes": 1406,
+      "sha256": "8398437c303db37d420f752c3e009ed98540ed37754d8c6405c523c8c26f7841"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-expansion-v1-20261106/historical_metadata.py",
+      "bytes": 3143,
+      "sha256": "e9d293444da6671f9382347ce54888a6298a2702b8f2fbb723b7e976a16a240f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-expansion-v1-20261106/prepare.py",
+      "bytes": 9148,
+      "sha256": "3ed2c48a5f9ba980d745f8c906aa0a09c8a8c2cc7e64d96061f5b60f9285fc59"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-expansion-v1-20261106/run_device_free_tests.py",
+      "bytes": 1811,
+      "sha256": "6996bfa4320319bf3638ed604a48a6592531eaace7285a0828ccba7299f2de39"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-expansion-v1-20261106/runtime.py",
+      "bytes": 10927,
+      "sha256": "b34839acbb19d4c953f3530c5db00ec700cd8db436c7e5975e167977a834dda3"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-long-main-review-v1-20261107/audit.py",
+      "bytes": 16183,
+      "sha256": "b43a9711c2ab2fe6cddf056ff2e8f6ecc6f84cd35884f36f54fe6dbc7d10d4b8"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-long-main-review-v1-20261107/test_audit.py",
+      "bytes": 4988,
+      "sha256": "98e5311a54dbc2d67335d4636038d2317ca3332f2dc04d1dcf0fa8da3a02f182"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-short-duration-v1-20261106/audit.py",
+      "bytes": 11172,
+      "sha256": "6c7ad37ae2b9a09e53bb5942711c5ae2d52c8e1b737fc616b5af93462603c467"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-short-source-parity-v1-20261106/audit.py",
+      "bytes": 10521,
+      "sha256": "328f76ed8fe993b4e3cc886a350c6182cbdccb2fd56dad0ea68a143d0fe6d62d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-short-source-parity-v1-20261106/experiment.py",
+      "bytes": 12970,
+      "sha256": "c1a7ef0353c2c635010586dd7633dedb76f66b4e25f46991c8b205c2796de282"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-short-stability-review-v1-20261106/review.py",
+      "bytes": 12250,
+      "sha256": "32fca55f61a7d7fee67d0184b0a59eae76279f6815bee5687f70e69b3ffb3eb9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-short-stability-review-v1-20261106/test_review.py",
+      "bytes": 749,
+      "sha256": "212155f7f1d6f17dd7ad15f68fcbce9924c142bacdb3184ce85666e4e8d25d93"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-short-window12000-confirm-v1-20261107/audit.py",
+      "bytes": 6477,
+      "sha256": "e787ead5f32adf25f396021d19c99bec9ad4f673629b2df4d279f1fb8da4c2e4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-short-window12000-confirm-v1-20261107/experiment.py",
+      "bytes": 6574,
+      "sha256": "8fab9bf86a96254528961fccc49bb1c9e7b6c0ece534fc5899ddc2438d077303"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-short-window12000-confirm-v1-20261107/test_confirmation.py",
+      "bytes": 9718,
+      "sha256": "39f094c97d6893bb6632ab89bdbfc8202960827b99c84d9403f3c9523ce6f5b6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-short-window12000-v1-20261106/audit.py",
+      "bytes": 5306,
+      "sha256": "a7b09a5e6676b9d3355073633e2077d77cad646cbc4bc7874fed834945cbf15e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-g-short-window12000-v1-20261106/experiment.py",
+      "bytes": 7729,
+      "sha256": "918ccb5ffd6f36ad3cd2c64cf0334c206dd20601dc58fabcf26605ba7391c66a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-gpu-readiness-v2-20261106/readiness.py",
+      "bytes": 14238,
+      "sha256": "317b430893987ca25dde1a802e5a9b25d887286530e34a2bf8b19ba05cffd7f1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-gpu-readiness-v2-20261106/review_failure.py",
+      "bytes": 3730,
+      "sha256": "608fb02403755f51d5484762e3f0b21134007c571eb88cb6a96689e54324ffa4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-gpu-readiness-v2-20261106/test_readiness.py",
+      "bytes": 11742,
+      "sha256": "a7589db1351e0fd92d111363cca39cc5edf5cb736eb1c80d7312dbd7d94cd25a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-local-review-v1-20261106/audit_intel_main.py",
+      "bytes": 13426,
+      "sha256": "60210de04e597fd08aa5de6c501be8fa11878e6ebe01f77f3902e747c661bf1f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-local-review-v1-20261106/review_g_short_bridge.py",
+      "bytes": 15160,
+      "sha256": "d3b5111cb589ca930c605d20d832301bf11328c6dfc5baad68acbd7f6a1649dd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-40cnn-local-review-v1-20261106/test_intel_review.py",
+      "bytes": 2100,
+      "sha256": "6f3a43dad423c55ee9233abbddfa9320704478c6b724e8c60018359637583eed"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-energy-v1-20261106/common.py",
+      "bytes": 4592,
+      "sha256": "294cfbdf0c5d8a5b3691bb681f8116856a15281870597171cd8d863b8bd2e111"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-energy-v1-20261106/models.py",
+      "bytes": 4584,
+      "sha256": "4ec83a0f7718773d8124b9f199f0251242fa456ab7fc9ac6bc06bdaba7d0f179"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-energy-v1-20261106/report.py",
+      "bytes": 34486,
+      "sha256": "ae7eacaa95292253c16c8bf61a9124b0b9c73748b044fb4f947b6b69a1205669"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-energy-v1-20261106/resume.py",
+      "bytes": 4742,
+      "sha256": "31e6fd4fb2e00a24bb701dfd31ece8655fc5d5602d250d51a3a4dde74b71aa24"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-energy-v1-20261106/test_energy.py",
+      "bytes": 6105,
+      "sha256": "b74c850e32cd8cf341fc60d2817294d1aac8e391583f8f9a4024832bdd91694c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-energy-v1-20261106/test_transfer_adapter.py",
+      "bytes": 746,
+      "sha256": "5932f9727b3771a299569962f86cc98e96878e1682b60c3eff9b09c46722f4d7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-energy-v1-20261106/verify.py",
+      "bytes": 15213,
+      "sha256": "4b4adedeaf4c8467875c0a4648558e31ef68cd7a1fcc7e83a71c67e13ec8237d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-long-energy-v1-20261106/common.py",
+      "bytes": 6248,
+      "sha256": "d4f202b2837fc4b6cc2f4caa5868af33f0aed38868780b229a486d69d2807faa"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-long-energy-v1-20261106/models.py",
+      "bytes": 521,
+      "sha256": "c9e54912b6cffad8fee24295e5f6e4ce77dbb33fa55af228b2ef505fabd0bfba"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-long-energy-v1-20261106/report.py",
+      "bytes": 27811,
+      "sha256": "0765bbdedf29908e7b9d51a272b29a59f4a0e4e5c5ccb4b4f644574b1fc5b372"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-long-energy-v1-20261106/test_g_energy.py",
+      "bytes": 3266,
+      "sha256": "1e27b523f955f96f9639f7715470fc77d9488443d0515e8f39037be4d6d68ed1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-long-energy-v1-20261106/verify.py",
+      "bytes": 9718,
+      "sha256": "7820413b15e3f85d40a6991b0fba6c1feadc32ed8e82d514dc296846c5770fde"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-short-energy-v1-20261106/common.py",
+      "bytes": 5610,
+      "sha256": "be36a1c6fa0e0ff64cab067dfd4d17c5691825437d6f5a75332b85346b1b4746"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-short-energy-v1-20261106/models.py",
+      "bytes": 483,
+      "sha256": "c0972acbb57694b0197ed08e8d03e339062e3565a3ec212f465edfc980af872a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-short-energy-v1-20261106/report.py",
+      "bytes": 24105,
+      "sha256": "553dc06ff13d1fb4e8fd077a56f281e4b6e00e4468c45e6e08b1c41c93c04c9e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-short-energy-v1-20261106/run_v2.py",
+      "bytes": 1424,
+      "sha256": "ea9932ea7d741024a75cb701d91e6f89184feeb413995050f6080d49a857977e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-short-energy-v1-20261106/test_short.py",
+      "bytes": 3247,
+      "sha256": "5874bbb8173c23a7acfe5d540fb7ee6df62f1590e045758215e0586d46f672dd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-short-energy-v1-20261106/test_v5_adapter.py",
+      "bytes": 907,
+      "sha256": "04ac79fa9df16f6ab74b7770cd91bb1bbe2a44100665136e481238e97b4ec737"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-g-short-energy-v1-20261106/verify.py",
+      "bytes": 12634,
+      "sha256": "d9b239e3cf1e407fd22630f1db2aa87dec28ffc86d22e2cdc5f3ee4217de859b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-gpu-timing-v1-20261105/common.py",
+      "bytes": 2348,
+      "sha256": "f8d6597d95f16ded72143aac01cec09acadf80def84237e8a2f73f4b5fa59b69"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-gpu-timing-v1-20261105/run.py",
+      "bytes": 2754,
+      "sha256": "eea2aa3adc975ec0e5e32da2a4699b7e0d765bdab52ea68e77b876bc5ef9cbc1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-gpu-timing-v1-20261105/test_numeric.py",
+      "bytes": 3700,
+      "sha256": "0ccb29bb77caf85f5183f4a96540e666f1141d9129253432d2e97ecd3f19e69b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-gpu-timing-v1-20261105/transfer.py",
+      "bytes": 2587,
+      "sha256": "3899972cf8bbb531dbe6e4e1e090ee54cc5391820b8cf3c941c95989a4b383a6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-operator-aware-v1-20261105/audit.py",
+      "bytes": 3341,
+      "sha256": "4135bbc026091999d017990a974cde875b2bfc55e239a159789e825ded79f7c7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-operator-aware-v1-20261105/modeling.py",
+      "bytes": 6075,
+      "sha256": "8dbbe30901826e025bbff01729709d5d654993e48789ff7cdd30eab527380c71"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-operator-aware-v1-20261105/report.py",
+      "bytes": 8370,
+      "sha256": "c381d57c8a4cf0600f2f99b4daa895ec9328e4f4dc98f0d3a8152818f61c5fa1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-operator-aware-v1-20261105/test_features.py",
+      "bytes": 2237,
+      "sha256": "2a74d1903b1ee530816ed2e80475aad6a9705c026c9462043784043342c6ccf4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-operator-aware-v1-20261105/test_plan.py",
+      "bytes": 1215,
+      "sha256": "caccd057e02bd5c0058fdabdae88042da7ee630be21ea8046fdf179081f530ee"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-operator-aware-v1-20261105/verify.py",
+      "bytes": 649,
+      "sha256": "a777ef92a814b008e32d33d1d0366a15ae9bcc6e972ad61fd936a100d40a7087"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-static-coverage-v2-20261107/features.py",
+      "bytes": 6864,
+      "sha256": "f77a746ade2c739387672420a70831e37b16030f028d6171e4dd510a831b3d2b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-static-coverage-v2-20261107/test_features.py",
+      "bytes": 5692,
+      "sha256": "006c7963dd8ebbf0504a64574291fe367dda4e651df96849e9bd82802a8e0666"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-static-coverage-v2-20261107/test_verification.py",
+      "bytes": 1187,
+      "sha256": "09c9c342a9c12ddfb56950127f1de3b076bb02e26742a41e4069e5028e01e81c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v8-static-coverage-v2-20261107/verify.py",
+      "bytes": 10401,
+      "sha256": "02ce9469485fc17741980d1723965e9d3a4188737569e1090647139f401d4d7d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-dev32-intel-g-long-v1-20261107/core.py",
+      "bytes": 4945,
+      "sha256": "8b0ce7a79844ba3aec78c4958e48a3f6e2c7f1ac7796b951b382ea3db9e11f85"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-dev32-intel-g-long-v1-20261107/data.py",
+      "bytes": 8631,
+      "sha256": "cd8fd8b5b6949d8752d7cdad1439c9b2addc00668560827016bf114d120001fe"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-dev32-intel-g-long-v1-20261107/report.py",
+      "bytes": 7809,
+      "sha256": "4817f3f301fd095a082364f37f58f440dfdc61dd6b720c5e70af1c5baf3bd671"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-dev32-intel-g-long-v1-20261107/test_study.py",
+      "bytes": 5638,
+      "sha256": "ef0d887ed284fa60e4cdef463027bf6af2b40f8b598d980e108db024addf1692"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-dev32-intel-g-long-v1-20261107/verify.py",
+      "bytes": 14131,
+      "sha256": "055d80c84d5fc826789838df2c46ec1c1a531a67b5b6d92abeb1d71edb4f34bc"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short12000-dev32-modeling-v1-20261107/core.py",
+      "bytes": 4911,
+      "sha256": "f03833b0405b27e0987bff88aa6d95f6a8f566924690a9a2b4407b8f5fa2796f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short12000-dev32-modeling-v1-20261107/data.py",
+      "bytes": 4907,
+      "sha256": "e5d72a4ea2e916d8f2cc0c608055dc2d8087d8c106657c2598d77f78d9616851"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short12000-dev32-modeling-v1-20261107/report.py",
+      "bytes": 6032,
+      "sha256": "b110002e1a12691a5d350768384e61ca647c66fd1942cbaa142f91e463b4528c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short12000-dev32-modeling-v1-20261107/test_study.py",
+      "bytes": 5678,
+      "sha256": "8f799d602159c5dc3ed577f3a4cc66f1f6b76425531d639bb48744b53d1ce0e4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short12000-dev32-modeling-v1-20261107/verify.py",
+      "bytes": 14038,
+      "sha256": "63963e98744fa740bf71832ec8e74d9ae530fda820d9098b56db0136a2baa95c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short300-dev32-modeling-v1-20261107/core.py",
+      "bytes": 4912,
+      "sha256": "11564ba16321760017be9e67a21c6d56c1bf301301407a7cadc4e9b6aad708a6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short300-dev32-modeling-v1-20261107/data.py",
+      "bytes": 7954,
+      "sha256": "67024b3520b7aba0e85fa178e106164038e7a326fcb4b9b08109391deb02711f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short300-dev32-modeling-v1-20261107/offline.py",
+      "bytes": 3216,
+      "sha256": "bb868514394a0b28c8bd7fdbea7bf084af59c5b8074d43ffaed0634e056b9f34"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short300-dev32-modeling-v1-20261107/report.py",
+      "bytes": 6719,
+      "sha256": "f3cc66b4d7f6132957f56846d7e77f61bd5abc1281356a21559d6ac495ee5e5c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short300-dev32-modeling-v1-20261107/test_study.py",
+      "bytes": 6245,
+      "sha256": "121bf91f8f6609aec78a4786b305b03a76ff6491c3fa75c8b2562b1494befb99"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short300-dev32-modeling-v1-20261107/verify.py",
+      "bytes": 14184,
+      "sha256": "10d7ea2c1b21e3c63f6c08e54edfd62eaf930c3b4c2ea3903af23d4054d09c73"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-short300-new6-v1-20261107/audit.py",
+      "bytes": 11587,
+      "sha256": "6498ade4c8c9ed8bd57e4657ce8fed7dde9c519dbc466f4459c3cfd801f19e2b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-smallbatch12000-dev32-v1-20261107/audit.py",
+      "bytes": 19186,
+      "sha256": "671c4ee46868de22ab789814085a0c631a2a741ed64793030633eed2148acb65"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-smallbatch12000-dev32-v1-20261107/experiment.py",
+      "bytes": 16298,
+      "sha256": "d7ea2b8a2dc47df3cd70de02c78f7ae82ee37e552e1416bd9d154d9354a8c4d4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-g-smallbatch12000-dev32-v1-20261107/runner.py",
+      "bytes": 2885,
+      "sha256": "5978550d10da9b88db6635a22b073de85d67d23c13555879dba25e872be465c1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-evaluation-v1-20261107/offline.py",
+      "bytes": 1331,
+      "sha256": "4b02221f6225af3c8b3c1c54ec61e9073f1d19f23404e7a75e7467659a7ba39e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-evaluation-v1-20261107/report.py",
+      "bytes": 10859,
+      "sha256": "a3fa28f0006fb124ab8c6f54c7f5fc645edc572f5baff5e1278a1db470d47a2f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-evaluation-v1-20261107/test_evaluation.py",
+      "bytes": 3567,
+      "sha256": "07a362e93459bdd8fa92dfe56eed720d2190c28175b8fb3f6b690c6e5e7da546"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-evaluation-v1-20261107/verify.py",
+      "bytes": 7157,
+      "sha256": "cd8a494a37458c4946911f6ab1f34b835605584cec843f02b677abc9d6124a0b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-gpu-test-v1-20261107/audit.py",
+      "bytes": 14036,
+      "sha256": "3e02e970fc5a6029187d0ef9f0097357c19dc43bae19f6b2006652b52e87f1f2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-gpu-test-v1-20261107/offline.py",
+      "bytes": 1764,
+      "sha256": "78760efd9c6ea03dd096c80c947b1b73a83364970aaa1f6609e238ee9cbbc2c6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-gpu-test-v1-20261107/test_campaign.py",
+      "bytes": 11127,
+      "sha256": "0bbcc9d453d9321c30f5ebc7852d1ffddfaf7e85dd3a9f247c527882e4a4845d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-intel-test-v1-20261107/audit.py",
+      "bytes": 11491,
+      "sha256": "bf29457ddf13fe9ab3a6e8ac664efcccfcbddb312c4178588668164075041d25"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-intel-test-v1-20261107/offline.py",
+      "bytes": 1554,
+      "sha256": "5adbfa078706937476f9e6b9cf8ed43d9ae505716f29a1b1324f4b209f6be7af"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-intel-test-v1-20261107/test_campaign.py",
+      "bytes": 10217,
+      "sha256": "6ab41ecdca5ff2709a1d48f12b34c08e3f0010300f43960defb2daed7101e4c7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-readiness-v1-20261107/readiness.py",
+      "bytes": 15748,
+      "sha256": "32e438662fc8cdbca99535da33ef571c10289f96d39ba6d0dc266ad22bcd9c94"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-readiness-v1-20261107/test_readiness.py",
+      "bytes": 5221,
+      "sha256": "bb900e74b769002ce9b70d2c37e7d26bad7cd910714d9cf752e98bd692238dc8"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-short300-readiness-v1-20261107/readiness.py",
+      "bytes": 15766,
+      "sha256": "7dc8103c9bd01feb61f6e746c9dafbcf20521db87b6a85d903371a149e72de32"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-short300-readiness-v1-20261107/test_readiness.py",
+      "bytes": 5221,
+      "sha256": "bb900e74b769002ce9b70d2c37e7d26bad7cd910714d9cf752e98bd692238dc8"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-short300-v1-20261107/forecast.py",
+      "bytes": 12179,
+      "sha256": "9801b2ec14ce28ae7c383811f92d81b92f6180bbd5d289c9c32179daa4054fad"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-short300-v1-20261107/offline.py",
+      "bytes": 1822,
+      "sha256": "3135acdb725820185d5ef974bcc17cecd076a738d0d2dab91bf3502542042653"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-short300-v1-20261107/test_forecast.py",
+      "bytes": 4170,
+      "sha256": "88fef1afadb183819b813d1ccc302ebc51c611fcc8d7bd375e14710635da9093"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-v1-20261107/forecast.py",
+      "bytes": 10866,
+      "sha256": "ccb6eb3f26eaf013e600f1959f02c3233c1d31354ab92d4cb2dfd39544afa050"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-v1-20261107/test_forecast.py",
+      "bytes": 3086,
+      "sha256": "fedd5088473962c5d1e13203b6e7707ac3629aebd615197c0b51101e0073c6d5"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-v2-20261107/forecast.py",
+      "bytes": 10984,
+      "sha256": "92ef94132edb2f0c5932d5718ae5834286e5710e57e392577b2f48c008b52222"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-local-blind8-v2-20261107/test_forecast.py",
+      "bytes": 3551,
+      "sha256": "51af724d9d9006b60f824ee9374752d8cd37df58453613f070ee51dd2abb743c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi-direct-v1-20261107/audit.py",
+      "bytes": 9861,
+      "sha256": "4bf22d7b3fade8c33fec28b2d0a015c2db951529dd17a706c6dfabe494c18f79"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi-direct-v1-20261107/build.py",
+      "bytes": 6171,
+      "sha256": "ef9e366c6caf0737bea014f9dc767ab42e846f5efcef2650ff265bbb93e01c69"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi-direct-v1-20261107/campaign.py",
+      "bytes": 9839,
+      "sha256": "0a7b50acda67bcac3167c0747b59afde358c1c68d1fd49cdcaab3e1cef2ab6e2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi-direct-v1-20261107/offline.py",
+      "bytes": 1759,
+      "sha256": "78b573b3fa8e94d1cbcfabfeef52de36fd3cb46c42c1cb87737e09d34ea8947d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi-direct-v1-20261107/support.py",
+      "bytes": 2710,
+      "sha256": "f01fe1333a1a3a8c163ea239ee4df3b760467e1ed4b9b9acb7a2c02176a2fddf"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi-direct-v1-20261107/test_direct.py",
+      "bytes": 8358,
+      "sha256": "f6ab227e7a5b95d0bb199327127ecdf273cdfe542361bb118b23fd5534f0fc52"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi32-modeling-v1-20261107/core.py",
+      "bytes": 4882,
+      "sha256": "9e47eff08c5a3522c75b944d40c785e4cd692ee6240b4b66ee2bea14754b3fb4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi32-modeling-v1-20261107/data.py",
+      "bytes": 4833,
+      "sha256": "3bf672f949d49c626dc721b11093ef13ac7404db3ee2ba9b993ad14766dd27a6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi32-modeling-v1-20261107/run.py",
+      "bytes": 5375,
+      "sha256": "cd9113ae907e3b60e8155d2c583a572b6c55d82b3f8ea1b6210a37d97096bb55"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi32-modeling-v1-20261107/study.py",
+      "bytes": 16476,
+      "sha256": "4ed1d7c50182a6c32cdeb9585e3cec39183c573fc2d9da04ec3a702486c5f099"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi32-modeling-v1-20261107/test_study.py",
+      "bytes": 6245,
+      "sha256": "121bf91f8f6609aec78a4786b305b03a76ff6491c3fa75c8b2562b1494befb99"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "research/v9-pi32-modeling-v1-20261107/verify.py",
+      "bytes": 14171,
+      "sha256": "3b4841c316d5a95fe6916ac9b35ded81a3e7ac8070ca54275bcdfc5da216805c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_observer_pilot.py",
+      "bytes": 5818,
+      "sha256": "d55c0a91a7ecd2375349aebd40d3c74bcd42d633b15c0b9833401fd5a5ea81ed"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_operation_latency.py",
+      "bytes": 10102,
+      "sha256": "62092be1601bfe9029d7bff639609f94b06a426c061fc8ff4291a72cda63dfcb"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_operation_thread_sensitivity.py",
+      "bytes": 7847,
+      "sha256": "59faf4d1c9f2a8ac8ddf73e2ed10237b5bccbc061d39128a50cad33727b51ccc"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_pi_accuracy_pareto.py",
+      "bytes": 8813,
+      "sha256": "c0c4d19901a868c4b4e01e168117061d39e9cdbbb74c514f8602bc3bba65a7b0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_pi_prediction_utility.py",
+      "bytes": 10849,
+      "sha256": "499062983f59fa06f9a3e0ec67ce0c80a72362eaf3cc0b7131f9de2d5c35e9ad"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_pi_v4_bridge.py",
+      "bytes": 33021,
+      "sha256": "dd16195e4d8c39c3b4e85eda77ac1dadc291bd4c37a753cbd58b8d9f3b925587"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_pi_v4_development.py",
+      "bytes": 31828,
+      "sha256": "789b3b86d94ba85ea6ef87e7fd023189ee239247a83af1d8e84f44287e9b504b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_pi_v4_prospective.py",
+      "bytes": 24115,
+      "sha256": "f44d585c48b87622b32e0bcd843f44e313c46ebfb0bf1af10b3cd4e196cffefd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_pilot_v2.py",
+      "bytes": 8289,
+      "sha256": "328a6a6548ecc7a2c64f00a06991851256765f20c6b88c01e02b66bdbe34c1b3"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_resnet18_panel.py",
+      "bytes": 5589,
+      "sha256": "41dc2e62dd9fe8b5d5e226a9272477912c33e3ee7f0a807e18100e20a454017f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_unseen_pi_validation.py",
+      "bytes": 14778,
+      "sha256": "0c1383cae001f1191e5ebafb56d8d9252701b84c5c1aa2718600a25252f0f7a7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/analyze_v4_local_accuracy.py",
+      "bytes": 26221,
+      "sha256": "d840bc132be0745aa673d2ba2ee237258df6631ec6de5f6a31e0bfda18ef8719"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_energy_sources.py",
+      "bytes": 3957,
+      "sha256": "9631efd26bca285a0119519c8fcb61d96ae44cea9b2be7725ef1c65d081b9127"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_intel_cpu_campaign.py",
+      "bytes": 16200,
+      "sha256": "c4af90cc7529c9631cb35960bad60e42a286501ea624533b7727930922b94139"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_pi_operation_scope.py",
+      "bytes": 17070,
+      "sha256": "2dabe3deb4e6b1e193076cfe1e113f96347147a8e32cc84002c795c811145e49"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_pi_v4_features.py",
+      "bytes": 30500,
+      "sha256": "79c8998141361c26ab3fd0e51db13e783ec601714c682de19f79ff1174bf663c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_pi_v6_v2.py",
+      "bytes": 4183,
+      "sha256": "72bd579a2dc63429e041f12a62e43d2bd16bc7cd4c806cb8c27970951a1b7116"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_received_pi_v6_v1.py",
+      "bytes": 11660,
+      "sha256": "743dbf8aba32142b1eb2803510e13bb2e78e31d4f01e1153409bb3c98b1a3b5f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_unseen_checkpoints.py",
+      "bytes": 8241,
+      "sha256": "58966ff9b3b2c8d56827ef53dbc75d9616a2905e32d9f08f41bec2d45168cd4b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_v4_checkpoints.py",
+      "bytes": 30267,
+      "sha256": "17890a3b4b4b8205686dc8f05e1b670c4a68022d97c52027cbc5a5a18cadb6f4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_v6_gpu_large_prospective_v1.py",
+      "bytes": 16191,
+      "sha256": "4d3c976945e1c179ce26476a4d6671453b841452ed1e1b64eec5e01deab48f32"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_v6_gpu_long_prospective_v1.py",
+      "bytes": 16179,
+      "sha256": "46815e82bd4fcc75c4b46a013075aa67c20f0e4c95c6c003e08b5c537e2765de"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_v6_gpu_short_prospective_v1.py",
+      "bytes": 16180,
+      "sha256": "a86af9f9b15d4fcb19173f22f7a5ef999cab4248ad33c22a05dc5487f66ed0c3"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/audit_v6_intel_prospective_v1.py",
+      "bytes": 14842,
+      "sha256": "537e397d8fdfb2a2b75a60bfec48e59ac8c9b843aa4d6dd9b51e7bce7bc753a0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/build_v6_static_features.py",
+      "bytes": 11577,
+      "sha256": "19b07c71f4b412389f35eb38a04e9a2446f1d2f656dc7184740e24700545c80f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/check_powerjoular.py",
+      "bytes": 2609,
+      "sha256": "fe93a014fae50820b5014bd8eaaad7faa2381839f9e43fb55bc86ee3d342ee56"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/compare_pi_prediction_methods.py",
+      "bytes": 9610,
+      "sha256": "544ce19722b5b5396a920b5c6f1147037a1522ecddcc27297b69699ec5f5af0b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/evaluate_intel_v5.py",
+      "bytes": 15420,
+      "sha256": "9d6f2d15c8d5f34619c9b37cdc1d27a0e73b957a8cc2c9922272b17c74a0a33d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/evaluate_nvidia_long_v5.py",
+      "bytes": 13624,
+      "sha256": "859262dd59191d7ea0492df6f5101404f278d1a4c3201d499d20bd68f68d8944"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/evaluate_nvidia_matched_v5.py",
+      "bytes": 14357,
+      "sha256": "d5e1480072499de0cb44c24c3f306bfbd8930200e636110f87e6fd6dfdcf58e6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/evaluate_pi_prediction.py",
+      "bytes": 8986,
+      "sha256": "e81acfea15574c6e1540a899d30537a39360f1682cec92221a56a4f65bff7708"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/evaluate_pi_prediction_v2.py",
+      "bytes": 9602,
+      "sha256": "6152f645bf711c8ecb6df3d9539c905422176914dde8259069c025f8ccf1abc1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/evaluate_pi_prediction_v3.py",
+      "bytes": 11922,
+      "sha256": "858be90c9f54edfa02ac7e0fb180a57ee71e2158f922fa75357b811f41a9a1e0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/evaluate_pi_prediction_v4.py",
+      "bytes": 21611,
+      "sha256": "ed24b2203f02d094cbbf6fe596bc1ad541d956fcaa68269ad625de8a3f9e6153"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/evaluate_pi_prediction_v5.py",
+      "bytes": 11581,
+      "sha256": "4c749749d62940c7c259731202393482f51927b320dee2e4835e18d84693243f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/evaluate_v6_cpu_timing.py",
+      "bytes": 5992,
+      "sha256": "a5cf454cb19f35f80571b02b8483361df3c4cc2e0436447dd2db7b41dd0ba423"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/evaluate_v6_gpu_timing.py",
+      "bytes": 13497,
+      "sha256": "03c67b02f7fe2502b15611e2e981485f2d01e7644b8462af2835efc0282a052f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/evaluate_v7_energy.py",
+      "bytes": 14973,
+      "sha256": "20952f3511f0242c6b6a1701e249f1a88d88c2cc1fb73e87de50818f10c58518"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/export_pi_reusable_dataset.py",
+      "bytes": 20390,
+      "sha256": "75881461b784c8d30fa1bd5d2798e48a4635558db1615708e7d9160b34e44317"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/extract_pi_static_features.py",
+      "bytes": 6467,
+      "sha256": "4d4ff5ee758faff3de33b23c63f9512f86c5db00c40c42fc77d379767893f40a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/freeze_v6_candidates.py",
+      "bytes": 13058,
+      "sha256": "5f98fff7b6c0a0d5d997c17c003516060913a0f6403e310e292d90cc4892c25e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/pi_v6_prospective.py",
+      "bytes": 21778,
+      "sha256": "d00f7698f199e93637fa8c4c547f96ec22177b7c7ee41c2329d2704f00d8d872"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/plan_v6_prospective_validation.py",
+      "bytes": 11689,
+      "sha256": "5cef0041a0e4d98fc14282dfeddec98bde7b53b3a8d5bfeb457413eeef4e6d05"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/plot_pi_accuracy_pareto.py",
+      "bytes": 3824,
+      "sha256": "aeec6aede71a71d05fcdf477246e9366e701ce82a6861701ffdc50b6f5da715a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/plot_pi_prediction_v4.py",
+      "bytes": 6297,
+      "sha256": "cf78e2bf864fabb2e9dc0496aa6de695018b30ec9b076b70736527c35da59d76"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/plot_pi_prediction_v5.py",
+      "bytes": 3161,
+      "sha256": "bbf9c9228a91fd200d454366512b54bb39a5e67cf8e243702dbb643e11fe5433"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/plot_pi_v4_prospective.py",
+      "bytes": 6541,
+      "sha256": "41382340af8b7567cf0e3e43583fbc96e54318ffffa2f82071fa402adab6e5f1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/plot_unseen_pi_validation.py",
+      "bytes": 4309,
+      "sha256": "3637ad3cf96b8861ee1cba36f8bcd41b6acdee368bfa3329e1e763ffa7ce9989"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/predict_v6_candidate.py",
+      "bytes": 1745,
+      "sha256": "cf9f8ebc6d53ac55a3672a6f7a8438d8ea400e6c0a1210c089fbcd1ad8e229f4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/prepare_pi_prediction.py",
+      "bytes": 11678,
+      "sha256": "31e535ed89d1cfd91578ce451b8c3a3ea8ad8adf72b44608455960b725c32986"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/prepare_pi_v4_bridge_reference.py",
+      "bytes": 9132,
+      "sha256": "029ac912475f57f1038ee73cdd2e6d073e9917d749f45491866048ac002173fa"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/prepare_pi_v4_design.py",
+      "bytes": 14933,
+      "sha256": "6f64e82f4e534cc27975d05b0a485633ae2c2ffd2d68996a3ffe8561376ac9a8"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/prepare_unseen_predictions.py",
+      "bytes": 10147,
+      "sha256": "bcf07368d9de70a61ac5c9b3a2c0c5b80eb2449ddd7ddb6839335064cf311dad"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/prepare_v6_prospective.py",
+      "bytes": 1207,
+      "sha256": "cd2967322d23782240e140c1ec413be26edfd0221d3df5d67479000be6dad071"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/preview_observer_pilot.py",
+      "bytes": 1307,
+      "sha256": "08bba80025cc5ae17ffffbee647f1ca96488df9536387a9495fea692bf7205f2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/project_pi_deployment_energy.py",
+      "bytes": 6691,
+      "sha256": "0bf03a3ec3f7981d8c095549ec161ebdcb303f57814e32fce34ea20cdf5f7419"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/prospective_v6_input_adapter_v2.py",
+      "bytes": 2014,
+      "sha256": "741b356638091739bfa0ef792249d905f50a2ecd0e520589b69d1b50ba7f6500"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/prospective_v6_local_readiness.py",
+      "bytes": 17051,
+      "sha256": "d7545eb5eba014ef3bd3240e16c61b0c443fb3f99899241d249d6f8c4232d9a2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/prospective_v6_local_readiness_v2.py",
+      "bytes": 17157,
+      "sha256": "c301d2efc136295667cffbc3bb62e28586bb6e16f0983521ad4fc15e284a2991"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/prospective_v6_main_v2.py",
+      "bytes": 6650,
+      "sha256": "bc23cec77bf52159830e443d540faf3ff16fc1a43e59576c2f6316e1e5d85484"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/prospective_v6_progress_v1.py",
+      "bytes": 6288,
+      "sha256": "31a6ec6e62fc3976f919412d74e97b20580bf87d97e3324681238ecc228a5447"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/replay_pi_analysis.py",
+      "bytes": 1653,
+      "sha256": "ffb132442156c5a727232ff4222a24485878f7bad184ad50c7f216016b95239c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/report_v6_cpu_timing.py",
+      "bytes": 18130,
+      "sha256": "47c69234852d4861ba0a10aab5bd8abda5aab819f06ad78bd800738cd10fe238"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/report_v7_energy.py",
+      "bytes": 16814,
+      "sha256": "74c927823cae9838e350636fd7997f18baf58811868f238b2394e0cc4205e2f7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/run_laptop_cpu_energy.py",
+      "bytes": 8242,
+      "sha256": "a5442658d3ca9c0503bf13f0ddb9d1ff7ec5a9d6be2304886627ac58b8753e0a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/run_laptop_gpu_energy.py",
+      "bytes": 9117,
+      "sha256": "acefd585f950938d93fecfc6daa0f749149245ffe61e2dfe8105c8ba32010971"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/run_laptop_smoke.py",
+      "bytes": 4437,
+      "sha256": "d4df9896d7e119e27a90ae0a26303fa278357769e0ae9be1d854741b6e47e149"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/run_pi_latency_characterization.py",
+      "bytes": 15632,
+      "sha256": "8d84231d549e8579c086aecddcc511313bd07618a3b22d953cd07a2d40d7a053"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/run_pi_operation_thread_sensitivity.py",
+      "bytes": 10986,
+      "sha256": "cbe15a28a988a75f9ef8c56841833f4209a036dcf647a85675fc989ab1d2756a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/run_pi_v4_bridge.py",
+      "bytes": 24110,
+      "sha256": "c3f3ee1f05df25eec0375d19840bd8248ab1f100c6814060b15a16d287160b66"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/run_pi_v4_development.py",
+      "bytes": 20300,
+      "sha256": "04dae8060a8dd2c0bfc0d931655e9e94cafe9445c509577c0635dff6be343a3e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/run_pi_v4_prospective.py",
+      "bytes": 19708,
+      "sha256": "bd9bbd5f27631c6ae41a22e82c3944888c11229f557813afab61f94b9f1f101d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/run_pi_v4_validation.py",
+      "bytes": 15620,
+      "sha256": "a956f0ae4c5b5e117cbe78b69f282ade3fcf9e32a0c19ef738c66d024eff9cdd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/run_unseen_pi_validation.py",
+      "bytes": 7113,
+      "sha256": "6d1dadd839ccb7b3e7760552ce0af7b46dc1e55e9b48e5ee718e1ccc62d4d0f0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/supplement_v7_controls.py",
+      "bytes": 4842,
+      "sha256": "f4549941059a3d975768166841ba9ee45e93a92d91ef8656599e074555bf8c3c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/synthesize_v6_timing.py",
+      "bytes": 20989,
+      "sha256": "a32a2d2f676334c36b66ee46c5e31c34bf41d103ec46aa72ca9abfbd5d7e0f86"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/v6_prospective_graph.py",
+      "bytes": 5892,
+      "sha256": "6beaf0fbc4c411d5b62e9ef8974d77a6993dd9a9729452da4843b9fedda9f53a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_pi_method_comparison.py",
+      "bytes": 17547,
+      "sha256": "3de6abfef7dbd21df4dfe4d8a673507ad06f6672c7726d19e4162f7978f5dd27"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_pi_prediction_v5.py",
+      "bytes": 12026,
+      "sha256": "38a9db82b26ac7eef08be7738ea792c07e771ce8e3ada8eaa8e93b2d1dff2082"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_pi_reusable_dataset.py",
+      "bytes": 4255,
+      "sha256": "7c6faa38b1adba5fe485d8dcba68e4f489c7bdee34dcbdcdd0b5cebd599d4bb4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_release.py",
+      "bytes": 1340,
+      "sha256": "7881fd958734d7833c88ff90c824db9c38b8e97a04e9466b0ad391df4d92edb7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_v6_candidates.py",
+      "bytes": 4217,
+      "sha256": "a7ff58ba8936888a6387d65b704e19d27ccf649f0b0128098dfcc6b4d57c7692"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_v6_cpu_timing.py",
+      "bytes": 12171,
+      "sha256": "92807800ffb14e03364ec945fe738c1c8aec0e7bbd10b9ed77f7f79454989836"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_v6_gpu_timing.py",
+      "bytes": 12171,
+      "sha256": "9b1b773eb1699f6a18ab44436840337c5016b7f2b2f3c99091e933efa14cd465"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_v6_prospective.py",
+      "bytes": 7242,
+      "sha256": "18240696d7a79b6d67a2d1bda2d4a0db937364e183d80b8e9bfa4abfe6bfdfe8"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_v6_prospective_v2.py",
+      "bytes": 7772,
+      "sha256": "4375e8a971ce89f6270d0042a28f2e384fb4746111f576d6d90b6c1604bb5037"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_v6_timing_synthesis.py",
+      "bytes": 7300,
+      "sha256": "aa5cabd46039f37abbf8b431fd2e3c6a7cdeb959749c60abac7ff9ae311d4b53"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_v6_timing_synthesis_v2.py",
+      "bytes": 7374,
+      "sha256": "9a550a0f3f0ec65c473e7be6692fc48c545c949de2d5ad62da37502a6a08fbf2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "scripts/verify_v7_energy.py",
+      "bytes": 11015,
+      "sha256": "c489dae0efe44e5ec48bdea6c6d0f912449ee3f8fa330f6d491217c16d3e6a69"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/__init__.py",
+      "bytes": 78,
+      "sha256": "c41783847f3aae98e8da542a6f728ad26082860e8d3103aa0f00c048b785e127"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/__init__.py",
+      "bytes": 42,
+      "sha256": "9317badebf8063871ea3b5484847115589dfdab64a2af698571bcc9161c8b6ed"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/accuracy.py",
+      "bytes": 8585,
+      "sha256": "d09dd8a03a0246114ad609a17e764afc82530cdffb1a0897257a2523941d3191"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/batch_pilot.py",
+      "bytes": 6293,
+      "sha256": "1b85e507a0734c194145647b24e110e9374f2a57e717dd11119bf54350dbc5c1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/bridge_comparison.py",
+      "bytes": 5613,
+      "sha256": "dc5c3990c0fa7564aa8ed728ea0b2fb8e1c60b6fa08379549e1f68c01bb601cc"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/config.py",
+      "bytes": 4248,
+      "sha256": "20cdd095bfe8fe3f480d13c350b75b945d41b3a4e2e01789504fd7a094ebb907"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/cooldown.py",
+      "bytes": 4882,
+      "sha256": "46dd0dfc9a0e478dcfdbaa7f96b96127fe6b3eeab350d5b6946662844f17dc2d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/energy_campaign.py",
+      "bytes": 10697,
+      "sha256": "90c94e4e904a3015868b220cfc68671a56830c908738e934043972966335322d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/energy_run.py",
+      "bytes": 12523,
+      "sha256": "aa7e8c1f96605d8d4258ac0156b34ef74bb45ed22cb32645b70bc156ed9f9c77"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/environment.py",
+      "bytes": 13366,
+      "sha256": "3bae6f536389bf2bcf86a2c57b0564782cee533c2354e058d023eb4605caf3a9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/frozen_validation.py",
+      "bytes": 5968,
+      "sha256": "44d573d5357d360b63176c61e144e0cef2fd8dd7b54522abd4376496d408f394"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/image_pilot.py",
+      "bytes": 13505,
+      "sha256": "e792909feca9f498f03f0fed96336b44e62ef77e4f2577c053d4ab10b1ae4955"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/intel_cpu_campaign.py",
+      "bytes": 16889,
+      "sha256": "3b1c5c095f40b4694144c2002d26f4cf3ac806f821d15798f7c6da145c7836aa"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/intel_cpu_suite.py",
+      "bytes": 18442,
+      "sha256": "ecdcce0d7f9031e8784ea9a5e7d9e13a91012336fae0a420dd7a816fa0e0b1c4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/intel_static_v5.py",
+      "bytes": 9737,
+      "sha256": "f963b4862caf2c81a2766d5b3f31e9ed538b18067084bde9f63c92e53419fb3b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/method_comparison.py",
+      "bytes": 18496,
+      "sha256": "2e0ab5e042acfb369fc18033d065af909c973136ba7b80805abf2e0ee0ac1580"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_collector.py",
+      "bytes": 2055,
+      "sha256": "590b5de92ab4cbe6d05fc077c4bb5e57293cbc04726b0637c688c9212d62ad6e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_counter_diagnostic.py",
+      "bytes": 29025,
+      "sha256": "7a8784a13da306f251491d47d5fd7c33e36130e07f0e89ec4242fc19b8341c29"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_gpu_batch.py",
+      "bytes": 16754,
+      "sha256": "4a6bd094f445c3b1e510f559a59560cdc62086fb1b039f314556ddbacdd9e597"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_gpu_campaign.py",
+      "bytes": 24087,
+      "sha256": "2d29286d5a6827b1725fe086a625ebfc1a394bd11dd47283239336972836082e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_gpu_feasibility.py",
+      "bytes": 13678,
+      "sha256": "5c0ade1a9df36094443acfcd96202e01ea552483bb4c85f13e7065ebf6ab5a9c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_gpu_matched_campaign.py",
+      "bytes": 28035,
+      "sha256": "1aef7c0c36764189b02d5c3faa316e51af8bca3f2b76f9ef76e45855bd10ebeb"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_gpu_pilot.py",
+      "bytes": 15263,
+      "sha256": "7bc949791622b653320d71f1b53c51d4a8f1b2704f8f12590a9ecf73f6a9e9f7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_gpu_window.py",
+      "bytes": 16084,
+      "sha256": "72e5fae55d05dbe433ab91f4cd2b92a1324e5576771d372656d2d3cd4d3903e8"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_large_batch_campaign.py",
+      "bytes": 26899,
+      "sha256": "ed4bf3d49d4e8372a339af3d70542d1b580e975dae81f22d452abe24254a5244"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_large_batch_feasibility.py",
+      "bytes": 20298,
+      "sha256": "8ecdeb2be14ef18b7d405eb9331884ef66a4f28c51fdfcf58bef117635870acc"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_large_batch_feasibility_v2.py",
+      "bytes": 20357,
+      "sha256": "0f9f6a96934344e18e40934716e899976bf0eb1b5858f41f035fb9a780deb932"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_matched_static_v5.py",
+      "bytes": 10516,
+      "sha256": "4d36a026a7a1d939569a9bd0a1c9de56bfd264736d34c6da081fc0a778ad35ba"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/nvidia_static_v5.py",
+      "bytes": 10524,
+      "sha256": "0b4a19750b72172da0e9dd5e5951b00800e2ce28397ecff25d6983a44f6c0cb7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/observer_pilot.py",
+      "bytes": 18291,
+      "sha256": "8a6f206dc96d7c22ae709a8bada98dfb32ee3bfd53464607f67b040294db9dc1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/observer_plan.py",
+      "bytes": 3763,
+      "sha256": "938e4267e8dcf3329ac0006df430d2459776ce6debf3b34adf27d72fa3973ba0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/operation_latency.py",
+      "bytes": 6017,
+      "sha256": "08d3537e877468e912a49e530cb2defb58b59f197eb1b67063f92100476825f6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/pilot.py",
+      "bytes": 5088,
+      "sha256": "c307329f72909a3bf39749b2ab0f1ddc4326349029120f780300d3a15d5664b9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/pilot_v2.py",
+      "bytes": 11760,
+      "sha256": "6228acb1aa357f05ca4714fa9be7fbdb63ca022e7c2b5c7ea0e222c689827f53"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/prospective_v6_campaign.py",
+      "bytes": 31689,
+      "sha256": "46d21314372924f56e2c8b859e9a3bcd0c71f74ba240957a7c094fb11e555ed6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/pytorch.py",
+      "bytes": 6302,
+      "sha256": "33b689c5b2036efa9391ddc782fd9706d035bc915e73cf7c5d4132b789eb6d37"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/real_cli.py",
+      "bytes": 9452,
+      "sha256": "2108016a85bc867e3c09f60e769bb95f275722acaac4807bb72a152304211a98"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/real_data.py",
+      "bytes": 10692,
+      "sha256": "42269112adbdeef9da26a0ffc699c24e871e74a64c80cc213c2d7641879e99b0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/runner.py",
+      "bytes": 1381,
+      "sha256": "6a799f607e5cf95899efb11e9589f87016d6dd7f84cc4dac02d4a77ca6a50458"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/saved_results.py",
+      "bytes": 4812,
+      "sha256": "28580054c1c1743d10f6ed8ddce0d7ba027c730aa4dcafc255b5f37b53bbd3a9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/static_prediction_v4.py",
+      "bytes": 12634,
+      "sha256": "744f8a54c4f1a9bb708822dd20d7bf4bf0f8f7892c4fbf3058cb2c095f520860"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/static_prediction_v5.py",
+      "bytes": 15087,
+      "sha256": "8d4ae5929ae420b5da781b58a95b5e37a890b1b2e1097974b888f5945e141fc6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/statistics.py",
+      "bytes": 2782,
+      "sha256": "ec4ae020fbeab215aac5b492e321b24fef3ce086e0799490e81a17d9e8e78d26"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/v6_dataset.py",
+      "bytes": 5341,
+      "sha256": "b65ae6dd16648da60b2c643be9745aea2af5e6fb058259d2473babfad47dc81b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/v6_reproduction.py",
+      "bytes": 7424,
+      "sha256": "89e47f529fb9276ee74cd8efbe241ed789cfee83caf4e397b388e1b745b94ff0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/v6_timing.py",
+      "bytes": 11823,
+      "sha256": "2d1fe6e448172a0d25717747a2e70d2c3590325672de7e62ca6caefcfaecd29e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/benchmark/v7_energy.py",
+      "bytes": 3882,
+      "sha256": "90072350e92a85e24b92cb279f9d795f1fb56dc9587176d9f576a414e2cd1747"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/cli.py",
+      "bytes": 11402,
+      "sha256": "bb40f779ccce44da5f792b51f4dce242c34e47fec5929216233de2114bd1422a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/config.py",
+      "bytes": 3192,
+      "sha256": "9ecbce34092cb532e328520751eb57b9948206328d8eba94ea96890a970b0de7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/data/__init__.py",
+      "bytes": 79,
+      "sha256": "abbf35dbf92551a3afeed26f21892b531f5903ee645aed10e9489a7b3e029923"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/data/cli.py",
+      "bytes": 1461,
+      "sha256": "dcefd7d36ec2ba7778d70caab7a657a58954da79ad6b662ba7f161dcc5128765"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/data/colab.py",
+      "bytes": 5246,
+      "sha256": "e8ed5870740623605a8845ed189c6b0c5bb18737e53e1daa07aea9aea127b645"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/data/config.py",
+      "bytes": 2174,
+      "sha256": "87657f680d718ff71a17bbeb6cb59d0ea871dcc936d3b6477a142a4e5db929b7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/data/manifest.py",
+      "bytes": 10789,
+      "sha256": "c994da945a0fee713c1c9f24ffdce89dd7a62fcd5f5e33b64bc05d86e5b6ed31"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/data/test_images.py",
+      "bytes": 3340,
+      "sha256": "2446f1da73b9f34b298f13b43df7b8d9d0dd0be0540113993409d76b293d553f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/measurement/__init__.py",
+      "bytes": 44,
+      "sha256": "e6ae6fa040f3853b9a578a0294579b15774c770d38d85560cded401f6106434d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/measurement/base.py",
+      "bytes": 1872,
+      "sha256": "e6689ff8d6ea107ef0328d27ea919efe85ea2aa93053b6edd964b576d4cfb287"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/measurement/estimation.py",
+      "bytes": 9384,
+      "sha256": "bd1fb52717f7506453199dabe782748e1a76a95144525e451031d85139e6cb02"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/measurement/intel_rapl.py",
+      "bytes": 3642,
+      "sha256": "5c3c744ef04b6ecd428cb774eea86ed45f431885373f6c4b0b2cb72976e83753"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/measurement/nvidia_interval.py",
+      "bytes": 3074,
+      "sha256": "70db6eaf0e0eaa31cd7ce464b1954b19ab7c8979eb3caf6d1ae9aa8d05ab4d6d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/measurement/nvidia_nvml.py",
+      "bytes": 6101,
+      "sha256": "270874b254165a2da7a7a631621f2d2d40c34aa7038e4bcecd3a101910b9b4ba"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/measurement/observer.py",
+      "bytes": 11464,
+      "sha256": "ef9cdd952a09727e34d5b4244110e3f40d723beb721790690000c01bdb58f62a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/measurement/pi.py",
+      "bytes": 1031,
+      "sha256": "294f26957c6ebf1675cb1f74b2af9210c7c92a57e5cb817ae8cff71d9abbc934"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/measurement/powerjoular_adapter.py",
+      "bytes": 8611,
+      "sha256": "1191ce046c662e15d73ac1b21597e56dbe0c1df6a82bcd57d380e41e452bad52"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/models/__init__.py",
+      "bytes": 39,
+      "sha256": "f70b99b8817cf3b98638bbe8b9580577dcc086119b0703d6b97954365af37c2a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/models/base.py",
+      "bytes": 499,
+      "sha256": "29ab58a5bd49d48490afc0537bea4553eb079b47106740108cf6dcbb3cbc0fbc"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/models/checkpoint.py",
+      "bytes": 14143,
+      "sha256": "ba7af8fec330aae74ca6cb409c217142891e2720358e4422be0124c03baf68ce"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/models/input.py",
+      "bytes": 811,
+      "sha256": "d55a79d5cf8786a949601a258466d2302ece1d48b6223523caf9d988b02d1458"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/models/operation.py",
+      "bytes": 3966,
+      "sha256": "7d5b45e8ad7605d0b22fd0d3e7be63691bd07e532697f75344d73a785c772c78"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/models/prospective_v6.py",
+      "bytes": 8083,
+      "sha256": "778103df8147231c308480c724ba77d134ca06333e00c335a38a7770ebc63f90"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/models/registry.py",
+      "bytes": 851,
+      "sha256": "0356eb6f87e29f913bfd948539271ee1aa9dae11c3ba16bc0d04c423059d3643"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/models/static_v4.py",
+      "bytes": 19209,
+      "sha256": "fc593249717f1c58c04e7813d9e6af330068e922430c13b3c642aa2956fa7bb5"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/models/static_v6.py",
+      "bytes": 7447,
+      "sha256": "7ee5a4befb110a881c0e4d089f5daacaed99a8e0edf5ca30dcdc8fb3f77a2804"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/models/v6_candidates.py",
+      "bytes": 2744,
+      "sha256": "482c2305c1eb40562d74558f9f0b57610ad192b24c1b90bf4f2f948f4878bbb5"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/results/__init__.py",
+      "bytes": 40,
+      "sha256": "a1fb63ccc46d8d0425399d32c31acbe3efc267b0340255f02b3ab4c8fd4340ee"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/results/estimation.py",
+      "bytes": 1813,
+      "sha256": "1166b421d4143148a354c216002ca6b49d02eeeb31091e6e46da7efcbdd986f2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/results/inference.py",
+      "bytes": 4051,
+      "sha256": "8d6a5880b1c71108f47f12c3cff4e6fe791da8bd89188624bb1299927e137b5c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/results/pilot.py",
+      "bytes": 3319,
+      "sha256": "6048e016d9291872fb94e25e2ce0e69e907402f226aeb6a15f5f66117be40f62"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/results/pilot_v2.py",
+      "bytes": 4002,
+      "sha256": "d9a09981d401b5dfc81621d6f2d9ddd1e0d0e249a31378d2de56fb1fa859739c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/results/real_data.py",
+      "bytes": 2940,
+      "sha256": "c4b43bf5dfa377fdd82588ca369268b6aeefcd3c0815cdda5e694842990759d2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/results/reusable.py",
+      "bytes": 13930,
+      "sha256": "3a2e9d83c36bac99dab0d94d0096a6d1d4a7f6ccbd68725f125b13108171e235"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/results/schema.py",
+      "bytes": 2533,
+      "sha256": "ba14a80ef91f93f775ecc2d37d1a6df0b85f78359e682e1f5e8d118153842ef7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/results/writer.py",
+      "bytes": 1805,
+      "sha256": "d0bab6ca17ce6a795d2b6a4cb5cf43d49a777b4174e5b22997d63fdbbb266d60"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/telemetry/__init__.py",
+      "bytes": 42,
+      "sha256": "a547e7f9dae44c6f34e159b5009b496e2c224025cbaac68f354491416b88b673"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/telemetry/base.py",
+      "bytes": 2134,
+      "sha256": "b27dc201414d1612cfb1e473fb133911b69f0461b3efb1cd7321245d3b5cb87d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/telemetry/intel.py",
+      "bytes": 2683,
+      "sha256": "ac05a53dd42c0fbc2ca7ed6b2f044db4593a6ff85a695edd01c5e3ab0c498bcf"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/telemetry/linux.py",
+      "bytes": 3150,
+      "sha256": "c5711e856e1020457578b4263098cc22d3129ff6e57e9bc5cd7e5385816b20ca"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/telemetry/raspberry_pi.py",
+      "bytes": 6964,
+      "sha256": "feb4f0e5c467bcb13bf34b982ba3a8abc0350d6f51c46983f0860a8d828d8908"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "src/energy_benchmark/telemetry/system_info.py",
+      "bytes": 5675,
+      "sha256": "a77d3b082adc9d1e372c37822d3a00d8b39e9e9ffc404e923c6bfe5095e0fe5d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_accuracy.py",
+      "bytes": 3991,
+      "sha256": "e2efce0ed313b110b28a31f44ea3912bd8057c75fd7c6a8510b1ed88a37632f8"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_accuracy_pareto.py",
+      "bytes": 2506,
+      "sha256": "1c6842bdfab612de229d78388d86ba06ad0d876222aa24e1d9768a9c37522d52"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_batch_pilot.py",
+      "bytes": 6836,
+      "sha256": "6cf04e083e9f1935042d824a736c6104e451833ce1f41756d631443d58d8d36b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_checkpoint.py",
+      "bytes": 3110,
+      "sha256": "8b7db636b95ca4e667e16dc2abe2b881022977417a9cac4df755cfd852c8bf16"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_colab_data.py",
+      "bytes": 3506,
+      "sha256": "4b5b62b1b52c70418136ff6567d5a877a2d6204eec8d0d55433d2a9d8dfe8776"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_data.py",
+      "bytes": 11804,
+      "sha256": "4c2b1bf56ecc71fdb7bf480880e92187953997474bc918948150d848db3e8db4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_deployment_scenarios.py",
+      "bytes": 1551,
+      "sha256": "8dde0e715cba52a557fd797f54edd81c67d7988b577ea86eb29c22b1ca90c223"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_energy_campaign.py",
+      "bytes": 6965,
+      "sha256": "5c4e0fe887ede8065fb89a5e4c856502279129465b9cc09ee2e331d2470f383b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_energy_estimation.py",
+      "bytes": 7068,
+      "sha256": "3a5850f0cbca97658edd5904f75f4b64bccb6519ac66199e3c46a2985e0fd26b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_energy_inventory.py",
+      "bytes": 3127,
+      "sha256": "debdb0d89dacc40960f4ef28316194df1216206b0264dadcb071f7fdd61e2ccd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_energy_run.py",
+      "bytes": 7425,
+      "sha256": "5216308255b4bc955fbb3e10fa9af9fefa02b93f38591b6b5f90a317057f5b76"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_foundation.py",
+      "bytes": 4447,
+      "sha256": "ea2b93873e8e9e73ee0e319c6d2a24e279248291e4d19ad749450aedd2cb0cfe"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_image_pilot.py",
+      "bytes": 5291,
+      "sha256": "bd8c937e12134bdc4ee707a6db476af6ca3e0629335139ffa795534da1917e86"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_inference.py",
+      "bytes": 16407,
+      "sha256": "ea89cf777e15732eb5206399f8d0e7676a4004a39d918bf5eb6cd7d860596a82"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_intel_cpu_campaign.py",
+      "bytes": 15683,
+      "sha256": "684742edb5ad8ccdedcbde6ba6dcd232b5402a96add4addd3f2bb8ce3fdaf4f1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_intel_cpu_readiness.py",
+      "bytes": 12944,
+      "sha256": "1ea1f2c54f282ea05902054e5389b95dd1b7d00d42a2cae164645788a17d28a3"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_intel_cpu_suite.py",
+      "bytes": 9856,
+      "sha256": "fd5101bf5618fd7edfd8c4610eaa232cc3cee7a15b52307ea817874e1b600feb"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_intel_static_v5.py",
+      "bytes": 6717,
+      "sha256": "21793020a6957af15c19de5d6afa8898b7b61d3610533f3bdf753a1974766aec"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_local_v9_milestone_transfer.py",
+      "bytes": 2460,
+      "sha256": "a8a587990d2c5c18418c887dd043c4b9fc39840ce3de6701b8c73c561ac6ca56"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_method_comparison.py",
+      "bytes": 9675,
+      "sha256": "0bdf85bc56b05077aee167d5c53974dfc152462b3a4d1feb6815ee48dd88e665"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_multi_model_batch_pilot.py",
+      "bytes": 6655,
+      "sha256": "afe70b7bd35f466ee547026ae56ce49c3eb24c0e284dc8695e7dd1320ea9b4d0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_collector.py",
+      "bytes": 5360,
+      "sha256": "5266514867af8c91d75418111d14f5dd08cd7986ab7f29ebdfa3777c7d18ed15"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_counter_diagnostic.py",
+      "bytes": 18599,
+      "sha256": "fa43d508514f3f808734134165291f2ba2e31840e30f9683ed360211a6cdc82a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_gpu_batch.py",
+      "bytes": 9603,
+      "sha256": "a737dea0e36dd2898e8264193f51a2f16482810beba979cdad6baabdffdb98a2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_gpu_campaign.py",
+      "bytes": 15213,
+      "sha256": "90206c1de6190592e095eb3e92fe681cc7b48cb8bfee26ad816b897b3bc0c381"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_gpu_feasibility.py",
+      "bytes": 10087,
+      "sha256": "e34e7fd4e38f9977a82ec292427e81b893d32d66038389ec9fc336b0421189b9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_gpu_matched_campaign.py",
+      "bytes": 18079,
+      "sha256": "0376fb5462ce0759e2c75eafb80fc09d18a9010b87fe52e201d341be5cfea0bc"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_gpu_pilot.py",
+      "bytes": 9435,
+      "sha256": "a44c31f19ffe5ec057c2f7ccc7ddc67bb173845cfdc3e16f6888902347977843"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_gpu_window.py",
+      "bytes": 11426,
+      "sha256": "3296fa21e6c02cc2bd025eb2399dded22abf50282b14723ab751bf1bd8454dc5"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_large_batch_campaign.py",
+      "bytes": 16341,
+      "sha256": "bb276f6795d392f6e9b9b2c561ab8bcd0a8465ba33f208de2cdd80acbefad23d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_large_batch_feasibility.py",
+      "bytes": 14015,
+      "sha256": "70d445adc024c40b1b440e7c425aaa01224cbbfcc5a42b70cb80b77b2f79bcce"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_large_batch_feasibility_v2.py",
+      "bytes": 14003,
+      "sha256": "cac0ef04e2ee903b069a2ba383e808e68164512e97441cdfac6e7c7c11fb8d7e"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_matched_static_v5.py",
+      "bytes": 6535,
+      "sha256": "431bc40d5ba99990760a9017468288ed93d02e0d15ceba6540948e14d4d1d681"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_readiness.py",
+      "bytes": 10821,
+      "sha256": "cd93e5e24f8d24e56d227cfb04d838c04edd753f5fa3e9e613ce23df54c67c57"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_nvidia_static_v5.py",
+      "bytes": 6525,
+      "sha256": "5ab43b1fee1dfb350420f3b115ebc12c4a9417498e8d4b1e07944cee4dd3a7b7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_observer.py",
+      "bytes": 8439,
+      "sha256": "2c0b149f8694ac9c158d3b549294e06758fc43d9cffe4eb964992cde71416562"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_observer_analysis.py",
+      "bytes": 2385,
+      "sha256": "506aa27809a5e8b8a0abd579b0968e0c53438c243222d3966ab69e207932d4f9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_observer_pilot.py",
+      "bytes": 10673,
+      "sha256": "58d40fd1f9a421d03028521743f7c27a694dd1809c2f1215d171c2729a741aba"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_observer_plan.py",
+      "bytes": 2767,
+      "sha256": "12d498e1069db4a5b24c9b6eb292e97c761a360368efe4c58806087b6d974213"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_operation_latency.py",
+      "bytes": 13542,
+      "sha256": "a4f20bbfd58b36754690baf06739542ebe96e52059d1a13975219736ec120f5b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_operation_latency_analysis.py",
+      "bytes": 1756,
+      "sha256": "5603ff6e89828d6ce58bbcac99eee7d502aa1fff3632482f65fe549b2539f24d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_operation_thread_closeout.py",
+      "bytes": 2528,
+      "sha256": "e9ea54825fc6f03e66850e9e140f6b918853da270a71d591b3526f1fe17c3692"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_operation_thread_sensitivity.py",
+      "bytes": 6284,
+      "sha256": "c9126b94175cfd6172377915bb23f01da677358deecedd13181b5010c4cc271c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_operation_scope.py",
+      "bytes": 5313,
+      "sha256": "d3f465f213c318b49074c65187da2a411b3dbf5f1b64265442e800b41a15de2a"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_prediction_dataset.py",
+      "bytes": 8288,
+      "sha256": "c5b7571362a35b08095dd1d51e52b4c9171b8ca6635c2994db22de8c79a12448"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_prediction_evaluation.py",
+      "bytes": 6621,
+      "sha256": "5bdf93a109427ef50bd432adc1bed0980943619791d855ef6f1700ebb829de33"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_prediction_utility.py",
+      "bytes": 3349,
+      "sha256": "fa5a05fe099c77562f358da15385b2dd471dd7576b283fda3264367c3a0eef6b"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_prediction_v2.py",
+      "bytes": 7877,
+      "sha256": "c9ed0ca67ee96c01adcd29547f74d204218fda22c0316910ead287989860c74f"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_prediction_v3.py",
+      "bytes": 7418,
+      "sha256": "8e88cd430526032188a846ccbd6055f2e19b7583db2e48181866374bfcd87ac6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_prediction_v4.py",
+      "bytes": 14071,
+      "sha256": "9ea477cce28b9c7f9e1bec4cee3b268bd8146147bc82fdf085416bbdc6a0b7ed"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_prediction_v5.py",
+      "bytes": 10583,
+      "sha256": "e26d94630752c081caf025f684107eef0e4e87fcfb29fc154eb3993b8d9ec1b1"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v4_accuracy_stage.py",
+      "bytes": 14594,
+      "sha256": "4f0f2ae3524723b50ac0b9b387b349535a6b668b4e02a9b023c1de7363914612"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v4_bridge.py",
+      "bytes": 20490,
+      "sha256": "3f9cecd9ea347d80b7683402b7e2af0673d2004d696bcfd1b50452f5747d68d9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v4_bridge_analysis.py",
+      "bytes": 14347,
+      "sha256": "764153280a8e5b4f12df1ffaa48882acab9b5a94ff162f9a82ffe8c0471e59e2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v4_design.py",
+      "bytes": 8457,
+      "sha256": "ada476852e4281514b5e344cfea442815dfc38a62f769bff38a46d550dfaf4a8"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v4_development.py",
+      "bytes": 16371,
+      "sha256": "36c5a0934bff4e06fa011fea95a3066ab096ac4c9be1e1f8384ed8dae02f5744"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v4_feature_audit.py",
+      "bytes": 10740,
+      "sha256": "d3ff70a4253c44ae8a575ea83ee9dcc6eabdd82366e5c7485147168e1c8a034d"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v4_prospective.py",
+      "bytes": 20774,
+      "sha256": "71fceca9d9f03fd35e33b04c9abb3aa3433f03c2aa319da23427f36b95230ecc"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v6_audit_v2.py",
+      "bytes": 8015,
+      "sha256": "3e32c0b67a202ca235110e8ab4b4f17032d884be5093a994b0e4af0ad6e5f1a6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v6_prospective.py",
+      "bytes": 5653,
+      "sha256": "a5fbdadb3788f93224f4f64851558763342c171edec65a5e06eeee397a0d85c9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v6_results_transfer.py",
+      "bytes": 3137,
+      "sha256": "7d652d161820aef960efbce52ba0cdf6e7adbcb043e6ea4b173d52854757fbf6"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v6_transfer.py",
+      "bytes": 2638,
+      "sha256": "b58e8dfa79945d1e7da7f46429c77684460ff18fa6ae73250b6dad6120f12b94"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pi_v9_results_transfer.py",
+      "bytes": 2139,
+      "sha256": "a946291d58506f4fe58027a183188cb227e61d89a40a3015b1d9bee59fda67d4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pilot.py",
+      "bytes": 13990,
+      "sha256": "e1ab8b2c91d3b2925e5f1941dbe446f58c434ea52a004ef1c1acc63b9b9b4f47"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_pilot_v2.py",
+      "bytes": 27452,
+      "sha256": "f42f29c17dc9d8095f33008031ed9d81d85e75bccb89673cfd716e49a359efc4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_powerjoular_adapter.py",
+      "bytes": 5307,
+      "sha256": "e5ec3f2d5b2a2652c80acd593b6b19f93d8294fe840041fd375c39efd29d77ca"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_prospective_v6_local_readiness.py",
+      "bytes": 6665,
+      "sha256": "76e86ac08166e14ced713d152dd2064b548272662390b050a86e17644597a321"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_prospective_v6_local_readiness_v2.py",
+      "bytes": 10377,
+      "sha256": "b8fc26da6055d70445dc485f6865816635c60f45b3aafe89f71b78ee07069f73"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_prospective_v6_main_v2.py",
+      "bytes": 6007,
+      "sha256": "ee693938af5a1d337a74b8a72ca9166482e25d33b0b6c5f4607d33a3bcbc1906"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_prospective_v6_progress_v1.py",
+      "bytes": 3465,
+      "sha256": "eea2fc11547f3a01444d5613dc7fae2d07f151ece9e784cbe4647b9e59445764"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_prospective_v6_runtime.py",
+      "bytes": 22227,
+      "sha256": "aac0c990dcd2f2adb32f8be76e3d4b24f6f4eaff5c565d55654852d32c28cb59"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_real_data.py",
+      "bytes": 8154,
+      "sha256": "b3bdf3fe0656643debff71f454a88933854a621fb707851fbba7ff9c392cb6c2"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_received_pi_v6.py",
+      "bytes": 2401,
+      "sha256": "e9d8c11db263afdcc27bdbb70594accaf9c359ea11c7440e857cbe958481b0d4"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_reusable_dataset.py",
+      "bytes": 10576,
+      "sha256": "9e34ffc95cdc0e7e2e64b625938e73f7f311dbc34024457cd46e300091796fcd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_telemetry.py",
+      "bytes": 17529,
+      "sha256": "bef17f089cbd9894cb7aa426aee7f620675330fdd0836062f319c455d05cc302"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_unseen_evaluation.py",
+      "bytes": 3195,
+      "sha256": "eb7aaddb438814162854cb330988adc6ea9bc91542214adfa82c60e6458630d7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_unseen_predictions.py",
+      "bytes": 3632,
+      "sha256": "d2769021341e45cc672169a9d1553cdaa8853b2dd7a20b74dc30958a35054010"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_unseen_runtime.py",
+      "bytes": 6988,
+      "sha256": "bbab74cde8e4bfee5896d1c9f10efacee47b82cb74cf26683f0d2281a272602c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v4_accuracy_analysis.py",
+      "bytes": 13694,
+      "sha256": "93783cabad6311a1d1cfd62204e680bceeef7e0575bcbc11fe0c74c8e6f81060"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v4_bridge_comparison.py",
+      "bytes": 4568,
+      "sha256": "350613114d27ffb9a88804f2da7d9064059847bb7c12b23822310c82f7d42622"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v4_checkpoint_audit.py",
+      "bytes": 10148,
+      "sha256": "fee52f9a5717bdb8418dc67bea1c1aac0630113b7bd1dcd77d393977895ccd75"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v4_checkpoint_runtime.py",
+      "bytes": 11238,
+      "sha256": "1b4d345209aa0fd4aa43d85d09c7940d87ce1e2d0eebc548f7b47632ed4842bd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v4_development_analysis.py",
+      "bytes": 15579,
+      "sha256": "76f5776fa1db0529955361828c0dcb44a0314d8fcb1618660d988b4b165f71d7"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v4_environment.py",
+      "bytes": 13782,
+      "sha256": "0834f36e9f882dbe5af046198a1510b1c5edc2faa18052c803a30eafb3546310"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v4_prospective_analysis.py",
+      "bytes": 11252,
+      "sha256": "e739dd71e4c744d7fd3a94b700a96ff9584d1d7ca9ef112692aba697fd389134"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v4_static_features.py",
+      "bytes": 16258,
+      "sha256": "98b35a03d447d36b7b64777dea5b267a04d598229f535ab8b49a31c1472e2b64"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_candidates.py",
+      "bytes": 3513,
+      "sha256": "9477b2a3b0b48219b10c2baa6dd5aa614c138e7ea4a18a25fc748b9b1e34d346"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_cpu_timing.py",
+      "bytes": 2973,
+      "sha256": "1ed796e9ee9a25a958eb99bf8f8a03767d62687e434510abc462c6332be08c42"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_dataset.py",
+      "bytes": 3894,
+      "sha256": "5845de3aa7cac86ace5c8049f4b3f27439a993a538e6e9e5f03b596515a68c32"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_gpu_large_prospective_audit.py",
+      "bytes": 3389,
+      "sha256": "7f4b700075a58fc5f4103baedd2f3720768a36ba853148cbcc1f796aa55e68b8"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_gpu_long_prospective_audit.py",
+      "bytes": 3383,
+      "sha256": "2f55a3383f79bae9678b8f49f456156eca881872bf4a6ebcf2aef32ff6129528"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_gpu_short_prospective_audit.py",
+      "bytes": 3384,
+      "sha256": "f881788a68f4f262591cfa3c9c24e6709bdda2f73fbb2389d7c0ee67cbf378e9"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_intel_prospective_audit.py",
+      "bytes": 2541,
+      "sha256": "0dac664b0b9b70d119f6cbd5b2833a5549af16a2681fc9a44f06b0088b689ab0"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_prospective_preparation.py",
+      "bytes": 3845,
+      "sha256": "c277af19718c72f6b0f4aab3cbe77ee6fee1ecc03d1e34807a36541492c19342"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_reproduction.py",
+      "bytes": 3338,
+      "sha256": "35bf14095858454bffc5401590ce3e85c5e924a58e02c3f752dae6e5b76a400c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_static_features.py",
+      "bytes": 5235,
+      "sha256": "f35c20e1b3617fea67592046ed6f7520a4c15cb58908416f1ad842ca0ef210ad"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_timing.py",
+      "bytes": 5593,
+      "sha256": "9acccd9f46db5cfeb7ed21aa082b288f1ed21c62f547c9b70e3f9ef36aaaa312"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v6_timing_synthesis.py",
+      "bytes": 1449,
+      "sha256": "c56a9cb6e071a87c39b3eed611b4798b86b3857abd7ebad445bd0528a8fda2bd"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_v7_energy.py",
+      "bytes": 1637,
+      "sha256": "ccaecca122f8ac5bf5d898f07904fb7f6f68c6c106678d6d2b6bbb1bf6ec806c"
+    },
+    {
+      "scope": "energy-aware-ai",
+      "path": "tests/test_windows_handoff.py",
+      "bytes": 6682,
+      "sha256": "3e7f20abaf2dbfb971a90a7fd7ac48bdb9277c3f9845e6be30d1b7038fad99c7"
+    }
+  ]
+}

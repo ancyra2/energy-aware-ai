@@ -1,0 +1,1116 @@
+{
+  "schema_version": "1.0",
+  "result_type": "latency_characterization_design_panel",
+  "status": "design_only",
+  "execution_enabled": false,
+  "source_audit": "artifacts/analysis/pi5-operation-scope-20261012-final/audit.json",
+  "source_audit_sha256": "6fe46358e47115e69215373f5473d6727ec637e805b13ed83fdcfaaeed93b3c6",
+  "generator_sha256": "27aff7c9b34144601b572f49bdb8d056a9a5b9e0e84c6a9265dcc88b0d349648",
+  "selection": "Lower median unique shape/config signature by input+output element volume per declared case type; no cost outcomes.",
+  "case_count": 12,
+  "batch_size": 1,
+  "cases": [
+    {
+      "case_id": "case-01",
+      "category": "conv_spatial",
+      "source_model": "convnext_tiny",
+      "source_pool": "original",
+      "source_node": "features_4_1",
+      "signature_count_in_pool": 27,
+      "static_signature_sha256": "c8f98907b2698356dcd22eeba970606f8b3960071360690bfabc11ac00d3f281",
+      "static_descriptor": {
+        "args": [
+          {
+            "input_index": 0
+          }
+        ],
+        "category": "conv_spatial",
+        "inputs": [
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 150528,
+                "shape": [
+                  1,
+                  192,
+                  28,
+                  28
+                ],
+                "stride": [
+                  150528,
+                  1,
+                  5376,
+                  192
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {
+          "bias": true,
+          "dilation": [
+            1,
+            1
+          ],
+          "groups": 1,
+          "in_channels": 192,
+          "kernel_size": [
+            2,
+            2
+          ],
+          "out_channels": 384,
+          "padding": [
+            0,
+            0
+          ],
+          "padding_mode": "zeros",
+          "stride": [
+            2,
+            2
+          ]
+        },
+        "operation": "Conv2d",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 75264,
+            "shape": [
+              1,
+              384,
+              14,
+              14
+            ],
+            "stride": [
+              75264,
+              196,
+              14,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case-02",
+      "category": "conv_pointwise",
+      "source_model": "squeezenet1_1",
+      "source_pool": "additional",
+      "source_node": "features_11_squeeze",
+      "signature_count_in_pool": 241,
+      "static_signature_sha256": "23b13a2904f96a649e91b00f4514e1b48c71ddffef97c1c0511785a3b347eaf8",
+      "static_descriptor": {
+        "args": [
+          {
+            "input_index": 0
+          }
+        ],
+        "category": "conv_pointwise",
+        "inputs": [
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 64896,
+                "shape": [
+                  1,
+                  384,
+                  13,
+                  13
+                ],
+                "stride": [
+                  64896,
+                  169,
+                  13,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {
+          "bias": true,
+          "dilation": [
+            1,
+            1
+          ],
+          "groups": 1,
+          "in_channels": 384,
+          "kernel_size": [
+            1,
+            1
+          ],
+          "out_channels": 64,
+          "padding": [
+            0,
+            0
+          ],
+          "padding_mode": "zeros",
+          "stride": [
+            1,
+            1
+          ]
+        },
+        "operation": "Conv2d",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 10816,
+            "shape": [
+              1,
+              64,
+              13,
+              13
+            ],
+            "stride": [
+              10816,
+              169,
+              13,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case-03",
+      "category": "conv_depthwise",
+      "source_model": "mobilenet_v3_large",
+      "source_pool": "original",
+      "source_node": "features_5_block_1_0",
+      "signature_count_in_pool": 53,
+      "static_signature_sha256": "4bc65c881a34c09eeecd86025775d83a2efbd862c856e01eb755d8b1e141ce92",
+      "static_descriptor": {
+        "args": [
+          {
+            "input_index": 0
+          }
+        ],
+        "category": "conv_depthwise",
+        "inputs": [
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 94080,
+                "shape": [
+                  1,
+                  120,
+                  28,
+                  28
+                ],
+                "stride": [
+                  94080,
+                  784,
+                  28,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {
+          "bias": false,
+          "dilation": [
+            1,
+            1
+          ],
+          "groups": 120,
+          "in_channels": 120,
+          "kernel_size": [
+            5,
+            5
+          ],
+          "out_channels": 120,
+          "padding": [
+            2,
+            2
+          ],
+          "padding_mode": "zeros",
+          "stride": [
+            1,
+            1
+          ]
+        },
+        "operation": "Conv2d",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 94080,
+            "shape": [
+              1,
+              120,
+              28,
+              28
+            ],
+            "stride": [
+              94080,
+              784,
+              28,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case-04",
+      "category": "conv_grouped",
+      "source_model": "regnet_y_400mf",
+      "source_pool": "additional",
+      "source_node": "trunk_output_block2_block2_1_f_b_0",
+      "signature_count_in_pool": 7,
+      "static_signature_sha256": "2ad789278a387ac80874057a2def80f717acf645a033b546ff39922bbfa68511",
+      "static_descriptor": {
+        "args": [
+          {
+            "input_index": 0
+          }
+        ],
+        "category": "conv_grouped",
+        "inputs": [
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 81536,
+                "shape": [
+                  1,
+                  104,
+                  28,
+                  28
+                ],
+                "stride": [
+                  81536,
+                  784,
+                  28,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {
+          "bias": false,
+          "dilation": [
+            1,
+            1
+          ],
+          "groups": 13,
+          "in_channels": 104,
+          "kernel_size": [
+            3,
+            3
+          ],
+          "out_channels": 104,
+          "padding": [
+            1,
+            1
+          ],
+          "padding_mode": "zeros",
+          "stride": [
+            1,
+            1
+          ]
+        },
+        "operation": "Conv2d",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 81536,
+            "shape": [
+              1,
+              104,
+              28,
+              28
+            ],
+            "stride": [
+              81536,
+              784,
+              28,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case-05",
+      "category": "linear",
+      "source_model": "mobilenet_v3_large",
+      "source_pool": "original",
+      "source_node": "classifier_0",
+      "signature_count_in_pool": 17,
+      "static_signature_sha256": "c268be0d51dfcd67b3435378c6e28c8bf639dde1b017cdeb73b399d71ca1209a",
+      "static_descriptor": {
+        "args": [
+          {
+            "input_index": 0
+          }
+        ],
+        "category": "linear",
+        "inputs": [
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 960,
+                "shape": [
+                  1,
+                  960
+                ],
+                "stride": [
+                  960,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {
+          "bias": true,
+          "in_features": 960,
+          "out_features": 1280
+        },
+        "operation": "Linear",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 1280,
+            "shape": [
+              1,
+              1280
+            ],
+            "stride": [
+              1280,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case-06",
+      "category": "normalization",
+      "source_model": "efficientnet_b0",
+      "source_pool": "original",
+      "source_node": "features_2_0_block_3_1",
+      "signature_count_in_pool": 140,
+      "static_signature_sha256": "ae51988c986a71dbca43ce56063b36723351fa329b4c2bdfce3cb81a7a3b1f67",
+      "static_descriptor": {
+        "args": [
+          {
+            "input_index": 0
+          }
+        ],
+        "category": "normalization",
+        "inputs": [
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 75264,
+                "shape": [
+                  1,
+                  24,
+                  56,
+                  56
+                ],
+                "stride": [
+                  75264,
+                  3136,
+                  56,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {
+          "bias": true,
+          "eps": 1e-05,
+          "num_features": 24
+        },
+        "operation": "BatchNorm2d",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 75264,
+            "shape": [
+              1,
+              24,
+              56,
+              56
+            ],
+            "stride": [
+              75264,
+              3136,
+              56,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case-07",
+      "category": "normalization",
+      "source_model": "convnext_tiny",
+      "source_pool": "original",
+      "source_node": "features_5_0_block_2",
+      "signature_count_in_pool": 4,
+      "static_signature_sha256": "288001b8ffa215786fdc6c76f5c0be4440131e7f5b444e0acfee63c6c88de4b1",
+      "static_descriptor": {
+        "args": [
+          {
+            "input_index": 0
+          }
+        ],
+        "category": "normalization",
+        "inputs": [
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 75264,
+                "shape": [
+                  1,
+                  14,
+                  14,
+                  384
+                ],
+                "stride": [
+                  75264,
+                  14,
+                  1,
+                  196
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {
+          "bias": true,
+          "eps": 1e-06,
+          "normalized_shape": [
+            384
+          ]
+        },
+        "operation": "LayerNorm",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 75264,
+            "shape": [
+              1,
+              14,
+              14,
+              384
+            ],
+            "stride": [
+              75264,
+              5376,
+              384,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case-08",
+      "category": "activation",
+      "source_model": "efficientnet_b2",
+      "source_pool": "original",
+      "source_node": "features_4_0_block_1_2",
+      "signature_count_in_pool": 33,
+      "static_signature_sha256": "04dbb67b4d6beab2a81f8e7aedd3f78ac9077c19fcffbebcc1153ae6db15b982",
+      "static_descriptor": {
+        "args": [
+          {
+            "input_index": 0
+          }
+        ],
+        "category": "activation",
+        "inputs": [
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 56448,
+                "shape": [
+                  1,
+                  288,
+                  14,
+                  14
+                ],
+                "stride": [
+                  56448,
+                  196,
+                  14,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {
+          "inplace": true
+        },
+        "operation": "SiLU",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 56448,
+            "shape": [
+              1,
+              288,
+              14,
+              14
+            ],
+            "stride": [
+              56448,
+              196,
+              14,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case-09",
+      "category": "pooling",
+      "source_model": "efficientnet_b0",
+      "source_pool": "original",
+      "source_node": "features_6_1_block_2_avgpool",
+      "signature_count_in_pool": 38,
+      "static_signature_sha256": "bb00ddbb16665d92ee77b729936a03eeaac3b4f386739d64fe5528ff2bbfb36d",
+      "static_descriptor": {
+        "args": [
+          {
+            "input_index": 0
+          }
+        ],
+        "category": "pooling",
+        "inputs": [
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 56448,
+                "shape": [
+                  1,
+                  1152,
+                  7,
+                  7
+                ],
+                "stride": [
+                  56448,
+                  49,
+                  7,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {
+          "output_size": 1
+        },
+        "operation": "AdaptiveAvgPool2d",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 1152,
+            "shape": [
+              1,
+              1152,
+              1,
+              1
+            ],
+            "stride": [
+              1152,
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case-10",
+      "category": "addition",
+      "source_model": "convnext_tiny",
+      "source_pool": "original",
+      "source_node": "add_15",
+      "signature_count_in_pool": 35,
+      "static_signature_sha256": "6ee038f132feb1ee19a4432c7ec59cf1f11bfad1595a3d76b0a3d0140f56685e",
+      "static_descriptor": {
+        "args": [
+          {
+            "input_index": 0
+          },
+          {
+            "input_index": 1
+          }
+        ],
+        "category": "addition",
+        "inputs": [
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 37632,
+                "shape": [
+                  1,
+                  768,
+                  7,
+                  7
+                ],
+                "stride": [
+                  37632,
+                  1,
+                  5376,
+                  768
+                ]
+              }
+            ]
+          },
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 37632,
+                "shape": [
+                  1,
+                  768,
+                  7,
+                  7
+                ],
+                "stride": [
+                  37632,
+                  49,
+                  7,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {},
+        "operation": "_operator.add",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 37632,
+            "shape": [
+              1,
+              768,
+              7,
+              7
+            ],
+            "stride": [
+              37632,
+              1,
+              5376,
+              768
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case-11",
+      "category": "multiplication",
+      "source_model": "convnext_tiny",
+      "source_pool": "original",
+      "source_node": "mul_6",
+      "signature_count_in_pool": 35,
+      "static_signature_sha256": "a72d6e8cdebf1de85a85e2802d15b13b7e79a72b534d9ee470eb7dd1e381d542",
+      "static_descriptor": {
+        "args": [
+          {
+            "input_index": 0
+          },
+          {
+            "input_index": 1
+          }
+        ],
+        "category": "multiplication",
+        "inputs": [
+          {
+            "parameter_or_constant": true,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 384,
+                "shape": [
+                  384,
+                  1,
+                  1
+                ],
+                "stride": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 75264,
+                "shape": [
+                  1,
+                  384,
+                  14,
+                  14
+                ],
+                "stride": [
+                  75264,
+                  1,
+                  5376,
+                  384
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {},
+        "operation": "_operator.mul",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 75264,
+            "shape": [
+              1,
+              384,
+              14,
+              14
+            ],
+            "stride": [
+              75264,
+              1,
+              5376,
+              384
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "case-12",
+      "category": "concatenation",
+      "source_model": "densenet121",
+      "source_pool": "additional",
+      "source_node": "cat_29",
+      "signature_count_in_pool": 72,
+      "static_signature_sha256": "34593f32f9b5e1dab5454c4a7b1c346d1a127f48948aa3d51db832a43e3abcb3",
+      "static_descriptor": {
+        "args": [
+          [
+            {
+              "input_index": 0
+            },
+            {
+              "input_index": 1
+            },
+            {
+              "input_index": 2
+            },
+            {
+              "input_index": 3
+            },
+            {
+              "input_index": 4
+            },
+            {
+              "input_index": 5
+            },
+            {
+              "input_index": 6
+            },
+            {
+              "input_index": 7
+            },
+            {
+              "input_index": 8
+            },
+            {
+              "input_index": 9
+            }
+          ],
+          1
+        ],
+        "category": "concatenation",
+        "inputs": [
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 50176,
+                "shape": [
+                  1,
+                  256,
+                  14,
+                  14
+                ],
+                "stride": [
+                  50176,
+                  196,
+                  14,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 6272,
+                "shape": [
+                  1,
+                  32,
+                  14,
+                  14
+                ],
+                "stride": [
+                  6272,
+                  196,
+                  14,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 6272,
+                "shape": [
+                  1,
+                  32,
+                  14,
+                  14
+                ],
+                "stride": [
+                  6272,
+                  196,
+                  14,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 6272,
+                "shape": [
+                  1,
+                  32,
+                  14,
+                  14
+                ],
+                "stride": [
+                  6272,
+                  196,
+                  14,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 6272,
+                "shape": [
+                  1,
+                  32,
+                  14,
+                  14
+                ],
+                "stride": [
+                  6272,
+                  196,
+                  14,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 6272,
+                "shape": [
+                  1,
+                  32,
+                  14,
+                  14
+                ],
+                "stride": [
+                  6272,
+                  196,
+                  14,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 6272,
+                "shape": [
+                  1,
+                  32,
+                  14,
+                  14
+                ],
+                "stride": [
+                  6272,
+                  196,
+                  14,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 6272,
+                "shape": [
+                  1,
+                  32,
+                  14,
+                  14
+                ],
+                "stride": [
+                  6272,
+                  196,
+                  14,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 6272,
+                "shape": [
+                  1,
+                  32,
+                  14,
+                  14
+                ],
+                "stride": [
+                  6272,
+                  196,
+                  14,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "parameter_or_constant": false,
+            "tensors": [
+              {
+                "dtype": "torch.float32",
+                "elements": 6272,
+                "shape": [
+                  1,
+                  32,
+                  14,
+                  14
+                ],
+                "stride": [
+                  6272,
+                  196,
+                  14,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "kwargs": {},
+        "module_config": {},
+        "operation": "torch.cat",
+        "outputs": [
+          {
+            "dtype": "torch.float32",
+            "elements": 106624,
+            "shape": [
+              1,
+              544,
+              14,
+              14
+            ],
+            "stride": [
+              106624,
+              196,
+              14,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Known eleven architectures form the descriptive planning pool.",
+    "This panel tests measurement feasibility, not accuracy of a V4 predictor.",
+    "One shape per type cannot identify a general per-operation cost function.",
+    "Layouts and operation options need exact adapter verification before execution.",
+    "No per-operation energy measurement or estimate is proposed."
+  ]
+}

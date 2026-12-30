@@ -1,0 +1,13 @@
+protocol_id: nvidia-gpu-window-feasibility-v1
+expected_gpu_name: NVIDIA GeForce RTX 3050 Laptop GPU
+models: [resnet18, mobilenet_v3_small]
+measured_images: [300, 3000, 12000]
+repeats: 3
+batch_size: 1
+threads: 4
+warmup_images: 40
+panel_images: 100
+worker_timeout_seconds: 1800
+thermal_admission: false
+cooldown_seconds: 0
+output_directory: artifacts/results/nvidia-gpu-window-pilot

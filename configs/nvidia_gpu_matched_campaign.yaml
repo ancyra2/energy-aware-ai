@@ -1,0 +1,5 @@
+protocol_id: nvidia-gpu-matched-300-campaign-v1
+base_protocol: configs/nvidia_gpu_feasibility.yaml
+feasibility_directory: artifacts/results/nvidia-gpu-feasibility/20261031T185621401584_ca25bf2e40f4437eb0322b4a76825d53
+output_directory: artifacts/results/nvidia-gpu-matched-300-campaign
+worker_timeout_seconds: 1800
