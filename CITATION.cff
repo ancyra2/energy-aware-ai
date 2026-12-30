@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite the software and identify the exact evidence version used in your analysis."
 type: software
+version: "0.1.1"
+url: "https://github.com/ancyra2/energy-aware-ai/releases/tag/v0.1.1"
 title: "Energy-Aware AI"
 authors:
   - family-names: Duran
@@ -13,3 +15,24 @@ keywords:
   - edge computing
   - model selection
 license: MIT
+references:
+  - type: data
+    authors:
+      - family-names: Duran
+        given-names: Talih
+    title: "Energy-Aware AI: CNN Inference Energy and Reproducibility Data"
+    version: "1.0"
+    year: 2026
+    publisher:
+      name: Zenodo
+    doi: "10.5281/zenodo.25798830"
+  - type: data
+    authors:
+      - family-names: Duran
+        given-names: Talih
+    title: "Energy-Aware AI: Extended Experimental Data and Research Evidence"
+    version: "1.0"
+    year: 2026
+    publisher:
+      name: Zenodo
+    doi: "10.5281/zenodo.25799801"

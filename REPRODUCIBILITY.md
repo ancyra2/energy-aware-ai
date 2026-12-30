@@ -2,11 +2,13 @@
 
 ## Offline checks
 
-The two research archives are pending publication on Zenodo. Only the software checks are available from this repository alone. The data commands below apply once the corresponding archives are available.
+Download [Tier 1, version 1.0](https://doi.org/10.5281/zenodo.25798830) and [Tier 2, version 1.0](https://doi.org/10.5281/zenodo.25799801) from Zenodo. The [data guide](DATA_AVAILABILITY.md) lists their SHA-256 digests. Compare both downloads before running code. For example, in PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath portable-v1.zip,thesis-evidence-v1.zip` from the download directory. Stop if either digest differs.
 
-Use the extracted source ZIP for the software integrity check. Alternatively, in a clone, run `git archive --format=zip --output=../energy-aware-ai-0.1.0.zip v0.1.0` and extract the result into an empty directory. The verifier expects exactly the distributed files without .git or installation metadata.
+Extract both archives into the same empty parent directory. The ZIP files already include the top-level folders `portable-v1/` and `thesis-evidence-v1/`. Keep them beside the software directory. Use the original extracted files for verification and separate working copies for any scripts that write output.
 
-Use Python 3.12 or later with assertions enabled. The standard-library readers were checked with Python 3.12.3 on Ubuntu under WSL 2 and Python 3.14.8 on Windows. These observations concern the saved records. The research package requires Python 3.14 or later.
+Use the extracted source ZIP for the software integrity check. Alternatively, in a clone, run `git archive --format=zip --output=../energy-aware-ai-0.1.1.zip v0.1.1` and extract the result into an empty directory. The verifier expects exactly the distributed files without .git or installation metadata.
+
+Use Python 3.12 or later with assertions enabled. The standard-library readers were checked with Python 3.12.3 on Ubuntu under WSL 2 and Python 3.14.8 on Windows. The downloaded Zenodo version 1.0 archives also passed the checks below with Python 3.13.7 on Windows. These observations concern the saved records. The research package requires Python 3.14 or later.
 
 Use a fresh extracted copy for each collection. Allow 300 MB for the files plus working space. Compare manifest hashes with the trusted inventory before executing local code. From the pristine software root run `python -I -S -B scripts/verify_release.py`. It checks the software inventory independently. Installation can create metadata, so install from a separate working copy.
 

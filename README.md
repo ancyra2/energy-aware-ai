@@ -25,7 +25,7 @@ The study froze 104 predictions before the corresponding tests. A later Compact 
 
 ## Install and try the software
 
-Version 0.1.0 requires Python 3.14 or later. From the software directory in an activated virtual environment, run the following commands.
+The Python package (0.1.0) requires Python 3.14 or later. From the software directory in an activated virtual environment, run the following commands.
 
 ```text
 python -m pip install .
@@ -39,10 +39,10 @@ To check a downloaded release, extract the GitHub source ZIP into a fresh direct
 
 ## Evidence and reproducibility
 
-Publication of both research archives on Zenodo is pending. This software release includes neither archive. [Data availability](DATA_AVAILABILITY.md) describes their scope and exclusions.
+Both datasets are openly available on Zenodo. The version DOIs below identify the archives used for verification. The [data guide](DATA_AVAILABILITY.md) provides checksums, concept DOIs and exclusions. The [original software release](https://github.com/ancyra2/energy-aware-ai/releases/tag/v0.1.0) accompanies the datasets. Release v0.1.1 updates the documentation and citations only.
 
-- **Tier 1** will support replay of stored forecasts, grouped model selection and sensitivity checks. From the extracted `portable-v1` directory, run `python -I -S -B 07-validation/verify.py` and `python -I -S -B 07-validation/verify_catalogue.py`.
-- **Tier 2** will support comparison with individual run records and historical studies. See the [evidence guide](docs/research/RELEASE_SCHEMA.md) for the relationships between records.
+- **Tier 1** ([10.5281/zenodo.25798830](https://doi.org/10.5281/zenodo.25798830)) supports replay of stored forecasts, grouped model selection and sensitivity checks. From the extracted `portable-v1` directory, run `python -I -S -B 07-validation/verify.py` and `python -I -S -B 07-validation/verify_catalogue.py`.
+- **Tier 2** ([10.5281/zenodo.25799801](https://doi.org/10.5281/zenodo.25799801)) supports comparison with individual run records and historical studies. See the [evidence guide](docs/research/RELEASE_SCHEMA.md) for the relationships between records.
 
 The four [training recipes](notebooks/README.md) document historical splits, model configurations and checkpoint selection. The recipes have not been run to reproduce the checkpoints. Some initialization revisions and eleven optimizer entries remain unresolved. The [technical input guide](docs/research/TECHNICAL_INPUTS.md) explains which historical workflows need additional assets. Some scripts can start acquisition, training or measurements. Keep those workflows separate from saved-data checks.
 
@@ -52,4 +52,4 @@ Raspberry Pi 5 estimates and outputs derived from them contain information from 
 
 Authorized original software uses the [MIT licence](LICENSE). Authorized original data and documentation use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [third-party notices and AI assistance](THIRD_PARTY_NOTICES.md) for exceptions and upstream credits. OpenAI Codex assisted with programming, numerical verification, visualization and documentation.
 
-Please cite the [software](CITATION.cff) and identify the version and evidence used. The [publication index](docs/publications/README.md) describes the academic context.
+Please cite the [software](CITATION.cff) and the [specific datasets](docs/publications/README.md) used in your analysis. The [publication index](docs/publications/README.md) describes the academic context.

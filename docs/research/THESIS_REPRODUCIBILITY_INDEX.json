@@ -9,7 +9,7 @@
     "scripts/verify_release.py"
   ],
   "limitations": [
-    "Software only. Tier 1 and Tier 2 are pending publication on Zenodo.",
+    "Software only. Zenodo distributes the two version 1.0 datasets separately. See DATA_AVAILABILITY.md for version DOIs and archive digests.",
     "Raw literature records, rendered graphics and fonts excluded. Training metadata incomplete.",
     "Historical dependencies incomplete",
     "No trained classifiers or image files"
@@ -24,14 +24,14 @@
     {
       "scope": "energy-aware-ai",
       "path": "CITATION.cff",
-      "bytes": 542,
-      "sha256": "385e8385ce2b7647f54dfa8950baf93595b408c5487c00eacd2421fd2a922c56"
+      "bytes": 1168,
+      "sha256": "483bdc67260b1fce4c5c47932687f765fd4312296107fd8cba34d43a2b360ad1"
     },
     {
       "scope": "energy-aware-ai",
       "path": "DATA_AVAILABILITY.md",
-      "bytes": 2375,
-      "sha256": "180a9de45846dac5b1e34c8a5cc208e7ebc8c86bf0ece711eba5f6aeddefa590"
+      "bytes": 3387,
+      "sha256": "58c064af3607d1100c49bc315feb20898bca898d45bb388f40e7a661ee09a31d"
     },
     {
       "scope": "energy-aware-ai",
@@ -42,20 +42,20 @@
     {
       "scope": "energy-aware-ai",
       "path": "README.md",
-      "bytes": 5383,
-      "sha256": "1020095c60fcf545e460736a0266fd217dfaccfc73096acf8de56da247d11ea9"
+      "bytes": 5759,
+      "sha256": "66ef1591fbdd856046123650de65e9ca0294275a15c89c3f3b79d11b08613cf1"
     },
     {
       "scope": "energy-aware-ai",
       "path": "REPRODUCIBILITY.md",
-      "bytes": 5503,
-      "sha256": "810556a11be161b9dffb4ad525f857bafea923b802565539af056cbdb1d368a7"
+      "bytes": 6151,
+      "sha256": "27b7c543725b4390064d6c649c8f492aec470c291b7779893b6bf9927212d535"
     },
     {
       "scope": "energy-aware-ai",
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 7199,
-      "sha256": "9412da8a6e47b0a7e9c681a9ac738f5829f210584db8055f5f76ecc0b9851f6b"
+      "bytes": 7317,
+      "sha256": "91503aefae5afb4c09c275ef0b57830056a6f9b16258872f0c0262841b4ec9f0"
     },
     {
       "scope": "energy-aware-ai",
@@ -396,14 +396,14 @@
     {
       "scope": "energy-aware-ai",
       "path": "docs/publications/README.md",
-      "bytes": 679,
-      "sha256": "f3193e19f5298cccc1b77dcca196e5a455ef5b4d0d371d5e95ca67fdad016675"
+      "bytes": 1683,
+      "sha256": "2cfbc652dee365297e1488c5fb67c761c1131c3d5a4bc421baf75ddaa7688598"
     },
     {
       "scope": "energy-aware-ai",
       "path": "docs/research/RELEASE_SCHEMA.md",
-      "bytes": 2092,
-      "sha256": "ed6b8cb2053c54baef7bcd09d4ab13beb252e12855a4ee97a6789064325cf5a8"
+      "bytes": 2183,
+      "sha256": "3f725ae5e18480017982373685ddbcc320190b0edd1dbe9588b4570fe5f79bd8"
     },
     {
       "scope": "energy-aware-ai",

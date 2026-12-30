@@ -1,6 +1,6 @@
 # Evidence guide
 
-The [software index](THESIS_REPRODUCIBILITY_INDEX.json) lists relative paths, sizes in bytes and SHA-256 digests for the software distribution. It excludes itself and the root manifest. The root manifest also covers the index. Tier 1 (`portable-v1`) and Tier 2 (`thesis-evidence-v1`) are pending separate publication on Zenodo. The table below explains how to use those collections when available. Historical paths in a saved state record provenance and should never be used to locate private files.
+The [software index](THESIS_REPRODUCIBILITY_INDEX.json) lists relative paths, sizes in bytes and SHA-256 digests for the software distribution. It excludes itself and the root manifest. The root manifest also covers the index. [Tier 1](https://doi.org/10.5281/zenodo.25798830) (`portable-v1`) and [Tier 2](https://doi.org/10.5281/zenodo.25799801) (`thesis-evidence-v1`) are published separately on Zenodo. The table below maps research questions to records in version 1.0 of each dataset. Historical paths in a saved state record provenance and should never be used to locate private files.
 
 | Question | Records | Interpretation |
 |---|---|---|

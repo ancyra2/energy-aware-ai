@@ -2,7 +2,7 @@
 
 Energy-Aware AI · Talih Duran · `energy-aware-ai` · companion software 0.1.0
 
-These terms apply to the Energy-Aware AI v0.1.0 software release. The two research archives are separate and pending publication on Zenodo. The grants below apply only to work authorized by the respective rights holders.
+These terms apply to the original v0.1.0 software and the v0.1.1 documentation update. Zenodo distributes [Tier 1](https://doi.org/10.5281/zenodo.25798830) and [Tier 2](https://doi.org/10.5281/zenodo.25799801) separately. Retain the notices in each archive. The grants below apply only to work authorized by the respective rights holders.
 
 - **Original software.** MIT applies to authorized original software. Retain the copyright and permission notice with copies or substantial portions. Existing grants remain in force.
 - **Original research data and documentation.** Authorized original research data and documentation are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See the [legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en). Credit Talih Duran, *Energy-Aware AI*, identify the collection, version and files used, retain supplied notices, link to the source and licence, and indicate any changes. Preserve prior change notices. No endorsement is implied.
